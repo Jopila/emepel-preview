@@ -6,8 +6,8 @@
     <meta name="description" content="EMEPEL — soluções profissionais de higiene, atendimento regional e distribuição oficial Suzano Professional." />
     <meta name="theme-color" content="#06245b" />
     <title>EMEPEL | Higiene profissional</title>
-    <link rel="stylesheet" href="assets/css/styles.css" />
-    <script src="assets/js/main.js" defer></script>
+    <link rel="stylesheet" href="assets/css/styles.css?v=20261004-4" />
+    <script src="assets/js/main.js?v=20261004-4" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
@@ -18,23 +18,24 @@
           <img src="assets/images/brands/emepel.jpeg" alt="EMEPEL" width="240" height="56" />
         </a>
 
-        <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav" data-menu-toggle>
-          <span></span><span></span><span></span>
-        </button>
-
         <nav class="main-nav" id="main-nav" aria-label="Navegação principal" data-nav>
-          <a href="#inicio" class="is-active">Início</a>
-          <a href="#solucoes">Soluções</a>
           <a href="#produtos">Produtos</a>
+          <a href="#solucoes">Soluções</a>
           <a href="#diferenciais">Por que a EMEPEL</a>
           <a href="#sobre">Sobre</a>
           <a href="#contato">Contato</a>
         </nav>
 
-        <a class="button button-primary header-cta" href="https://wa.me/5519981292364" target="_blank" rel="noreferrer">
-          Fale com um consultor
-          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
-        </a>
+        <div class="header-actions">
+          <a class="button button-primary header-cta" href="https://wa.me/5519981292364" target="_blank" rel="noreferrer" aria-label="Fale com um consultor da EMEPEL pelo WhatsApp">
+            <span class="header-cta-desktop">Fale com um consultor</span>
+            <span class="header-cta-mobile">WhatsApp</span>
+            <svg class="whatsapp-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z" /></svg>
+          </a>
+          <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav" data-menu-toggle>
+            <span></span><span></span><span></span>
+          </button>
+        </div>
       </div>
     </header>
 
@@ -45,12 +46,12 @@
             <h1>Higiene profissional que cuida do seu negócio.</h1>
             <p>Soluções confiáveis para empresas, com atendimento próximo e a qualidade Suzano Professional.</p>
             <div class="button-row">
-              <a class="button button-primary" href="https://wa.me/5519981292364" target="_blank" rel="noreferrer">
-                Falar com a EMEPEL
+              <a class="button button-primary" href="#produtos">
+                Conhecer produtos
                 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
               </a>
-              <a class="button button-secondary" href="#solucoes">
-                Conhecer soluções
+              <a class="button button-secondary" href="https://wa.me/5519981292364" target="_blank" rel="noreferrer">
+                Falar com a EMEPEL
                 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
               </a>
             </div>
@@ -61,22 +62,17 @@
           </div>
 
           <div class="hero-media reveal" aria-label="Produtos profissionais de higiene">
-            <img src="assets/images/content/hero-higiene.png" alt="Dispensers, papéis e toalhas para higiene profissional" />
+            <img src="assets/images/content/hero-higiene.png" alt="Dispensers, papéis e toalhas para higiene profissional" fetchpriority="high" />
           </div>
         </div>
-        <a class="scroll-cue" href="#solucoes" aria-label="Ir para soluções">
-          <span>Descubra</span>
-          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" /></svg>
-        </a>
       </section>
 
       <section class="solutions section" id="solucoes">
         <div class="container solutions-grid">
           <div class="section-intro reveal">
-            <span class="section-number" aria-hidden="true">02</span>
             <h2>Soluções completas para ambientes profissionais.</h2>
             <p>Produtos de higiene e cuidado para diferentes rotinas, espaços e necessidades.</p>
-            <a class="button button-primary" href="#contato">Ver todas as soluções
+            <a class="button button-secondary" href="#produtos">Ver produtos
               <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
             </a>
           </div>
@@ -107,7 +103,6 @@
       </section>
 
       <section class="product-showcase section" id="produtos" aria-labelledby="produtos-title">
-        <div class="showcase-accent" aria-hidden="true"></div>
         <div class="container">
           <div class="showcase-header reveal">
             <div>
@@ -257,7 +252,6 @@
       <section class="differentials" id="diferenciais">
         <div class="container differentials-grid">
           <div class="differentials-copy reveal">
-            <span class="section-number section-number-light" aria-hidden="true">04</span>
             <h2>Mais do que fornecer, a EMEPEL acompanha.</h2>
             <p>Atendimento próximo para indicar soluções adequadas à realidade de cada empresa.</p>
           </div>
@@ -283,7 +277,6 @@
       <section class="about section" id="sobre">
         <div class="container about-grid">
           <div class="about-copy reveal">
-            <span class="section-number" aria-hidden="true">05</span>
             <h2>Uma história feita de proximidade e confiança.</h2>
             <p>A EMEPEL distribui soluções profissionais de higiene e saúde com a qualidade de marcas reconhecidas mundialmente. Nosso trabalho começa ouvindo cada cliente e continua no atendimento do dia a dia.</p>
 
@@ -306,7 +299,6 @@
 
       <section class="contact" id="contato">
         <div class="container contact-main">
-          <span class="section-number section-number-light" aria-hidden="true">06</span>
           <div class="contact-heading reveal">
             <h2>Vamos encontrar a solução certa para sua empresa?</h2>
           </div>
