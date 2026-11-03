@@ -1,0 +1,226 @@
+/* Presentation-only theme for pinned Decap CMS 3.17.3. */
+:root { --panel-navy:#06245b; --panel-blue:#1469d4; --panel-ink:#10213c; --panel-muted:#556071; --panel-line:#dce4ef; --panel-bg:#f7f9fc; --panel-active:#eaf2ff; --panel-font:Inter,"Segoe UI",Helvetica,Arial,sans-serif; }
+html body { margin:0; background:var(--panel-bg); color:var(--panel-ink); font-family:var(--panel-font); -webkit-font-smoothing:antialiased; }
+*,*::before,*::after { box-sizing:border-box; }
+[hidden] { display:none!important; }
+#nc-root { font-family:var(--panel-font); color:var(--panel-ink); min-width:0; }
+#nc-root :is(button,input,textarea,select) { font-family:var(--panel-font); }
+#nc-root :is(a,button,input,textarea,[tabindex]):focus-visible,.guide :is(a,summary):focus-visible { outline:3px solid var(--panel-blue); outline-offset:3px; }
+#nc-root h1,#nc-root h2 { color:var(--panel-navy); }
+#nc-root button { cursor:pointer; }
+#nc-root button:disabled { cursor:default; }
+#nc-root [class*="-AppHeader-css"] { border-top:4px solid var(--panel-navy); border-bottom:1px solid var(--panel-line); box-shadow:none; }
+#nc-root [class*="-AppHeaderContent"] { max-width:1600px; min-height:76px; padding:0 32px; align-items:center; gap:20px; flex-direction:row; justify-content:space-between; }
+#nc-root [class*="-AppHeaderNavList"] { align-items:center; gap:8px; padding:0; }
+#nc-root [class*="-AppHeaderLogo"] { gap:22px; margin-right:20px; }
+#nc-root [class*="-AppHeaderLogo"] img { width:150px; height:auto; max-height:none; padding:0; mix-blend-mode:multiply; }
+.emepel-brand-caption { display:block; border-left:1px solid var(--panel-line); padding-left:22px; max-width:130px; font-size:13px; line-height:1.4; font-weight:600; color:var(--panel-navy); }
+#nc-root :is([class*="-AppHeaderNavLink"],[class*="-AppHeaderButton"]) { min-height:44px; height:auto; padding:12px 16px; gap:8px; border-radius:7px; font-size:14px; line-height:20px; font-weight:600; color:var(--panel-muted); }
+#nc-root .header-link-active { background:var(--panel-active); color:var(--panel-blue); }
+#nc-root :is([class*="-AppHeaderNavLink"],[class*="-AppHeaderButton"]) svg { color:currentColor; }
+#nc-root [class*="-AppHeaderActions"] { gap:16px; }
+#nc-root [class*="-AppHeaderActions"] > :has([class*="-AppHeaderQuickNewButton"]),#nc-root [class*="-AppHeaderSiteLink"] { display:none; }
+.emepel-help-links { display:flex; align-items:center; gap:16px; white-space:nowrap; }
+#nc-root .emepel-help-link { display:inline-flex; align-items:center; min-height:44px; color:var(--panel-navy); font-size:13px; font-weight:600; text-decoration:none; }
+.emepel-help-link:hover { text-decoration:underline!important; text-underline-offset:4px; }
+.emepel-help-link:last-child::after { content:''; width:15px; height:15px; margin-left:6px; background:currentColor; mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M14 3h7v7M21 3 10 14M10 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat; }
+#nc-root [class*="-AppMainContainer"] { max-width:1600px; width:100%; margin:0 auto; padding:0; }
+#nc-root [class*="-CollectionContainer"] { margin:0; padding:36px 32px; gap:32px; display:grid; grid-template-columns:252px minmax(0,1fr); align-items:start; }
+#nc-root [class*="-SidebarContainer"] { position:sticky; top:112px; width:100%; max-height:calc(100dvh - 140px); padding:22px 16px 14px; background:white; border:1px solid var(--panel-line); border-radius:12px; box-shadow:none; }
+#nc-root [class*="-SidebarHeading"] { margin:0 8px 18px; padding:0; font-size:18px; line-height:1.4; font-weight:700; color:var(--panel-navy); }
+#nc-root [class*="-SearchContainer"] { margin:0; padding:0; }
+#nc-root [class*="-InputContainer"] { margin:0; border:1px solid var(--panel-line); border-radius:7px; min-width:0; }
+#nc-root [class*="-SearchInput"] { width:100%; height:44px; padding-right:10px; font-size:12px; background:white; color:var(--panel-ink); }
+#nc-root [class*="-SidebarNavList"] { margin-top:18px; padding:0; }
+#nc-root [class*="-SidebarNavLink"] { padding:13px 12px; min-height:48px; gap:7px; border:0; border-radius:7px; margin-bottom:5px; font-size:14px; font-weight:600; color:var(--panel-muted); }
+#nc-root [class*="-SidebarNavLink"].sidebar-active { color:var(--panel-blue); background:var(--panel-active); box-shadow:inset 3px 0 0 var(--panel-blue); }
+#nc-root [class*="-SidebarNavLink"] [class*="-IconWrapper"] { width:20px; height:20px; background:currentColor; }
+#nc-root [class*="-SidebarNavLink"] svg { display:none; }
+#nc-root [data-testid="products"] [class*="-IconWrapper"] { mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m12 3 9 5v8l-9 5-9-5V8l9-5Zm0 10v8M3 8l9 5 9-5M7.5 5.5l9 5' fill='none' stroke='black' stroke-width='1.8' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat; }
+#nc-root [data-testid="categories"] [class*="-IconWrapper"] { mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3 7V5a2 2 0 0 1 2-2h5l3 3h6a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7Z' fill='none' stroke='black' stroke-width='1.8' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat; }
+#nc-root .emepel-sidebar-help { margin:28px 8px 0; padding-top:18px; border-top:1px solid var(--panel-line); color:var(--panel-blue); font-size:13px; line-height:1.6; text-decoration:none; }
+#nc-root .emepel-sidebar-help:hover { text-decoration:underline; }
+#nc-root [class*="-CollectionMain"] { padding:0; min-width:0; }
+#nc-root :is([class*="-CollectionTopContainer"],[class*="-SearchResultContainer"]) { width:100%; max-width:none; padding:0 0 24px; margin:0; border:0; box-shadow:none; background:transparent; }
+#nc-root :is([class*="-CollectionTopHeading"],[class*="-SearchResultHeading"]) { margin:0; font-size:32px; line-height:1.2; letter-spacing:-.8px; font-weight:700; overflow-wrap:anywhere; }
+#nc-root [class*="-CollectionTopNewButton"] { display:inline-flex; align-items:center; justify-content:center; gap:10px; min-height:46px; height:auto; padding:12px 18px; border:0; border-radius:8px; background:var(--panel-blue); color:white; font-size:14px; line-height:22px; font-weight:600; box-shadow:none; }
+#nc-root [class*="-CollectionTopNewButton"]::before { content:''; width:17px; height:17px; background:currentColor; mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 5v14M5 12h14' fill='none' stroke='black' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center/contain no-repeat; }
+#nc-root [class*="-CollectionTopNewButton"]:hover { background:var(--panel-navy); }
+#nc-root [class*="-CollectionTopDescription"] { margin:12px 0 0; padding:0; font-size:14px; line-height:1.65; color:var(--panel-muted); }
+#nc-root [class*="-CollectionControlsContainer"] { margin:0; width:100%; padding:14px 0; border-top:1px solid var(--panel-line); border-bottom:1px solid var(--panel-line); gap:8px; }
+#nc-root [class*="-ControlButton"] { min-height:42px; height:auto; border:1px solid var(--panel-line); border-radius:7px; background:white; font-size:13px; font-weight:600; }
+#nc-root [class*="-ViewControlsSection"] { margin-left:auto; gap:4px; }
+#nc-root [class*="-ViewControlsSection"] button { width:40px; height:42px; border-radius:6px; }
+#nc-root [class*="-CardsGrid"] { margin:16px 0 0; padding:0; gap:12px; }
+#nc-root [class*="-ListCard-card"] { width:100%; margin:0; border:1px solid var(--panel-line); border-radius:9px; background:white; box-shadow:none; }
+#nc-root [class*="-ListCardLink"] { padding:20px 48px 20px 22px; position:relative; }
+#nc-root [class*="-ListCardLink"]::after { content:''; position:absolute; top:calc(50% - 5px); right:24px; width:8px; height:8px; border:solid var(--panel-muted); border-width:1.5px 1.5px 0 0; transform:rotate(45deg); }
+#nc-root [class*="-ListCardLink"]:hover { background:#f1f6ff; }
+#nc-root :is([class*="-ListCardTitle"],[class*="-CardHeading"]) { font-size:15px; line-height:1.5; font-weight:600; white-space:pre-line; overflow-wrap:anywhere; }
+/* Keep the original React heading accessible and up to date. */
+#nc-root [data-emepel-summary] { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+.emepel-product-summary { min-width:0; }
+.emepel-product-name { display:block; font-size:15px; line-height:1.5; font-weight:650; color:var(--panel-navy); overflow-wrap:anywhere; }
+.emepel-product-meta { display:flex; align-items:center; flex-wrap:wrap; gap:8px 18px; margin-top:9px; font-size:12px; line-height:1.5; }
+.emepel-product-code { font-variant-numeric:tabular-nums; color:var(--panel-muted); }
+.emepel-product-status { display:inline-flex; align-items:center; gap:6px; color:#26714a; font-weight:600; }
+.emepel-product-status::before { content:''; width:6px; height:6px; border-radius:50%; background:currentColor; }
+.emepel-product-status[data-status="rascunho"] { color:#8a5a09; }
+.emepel-product-status[data-status="arquivado"] { color:var(--panel-muted); }
+#nc-root [class*="-GridCard-card"] { margin:0; flex:0 1 calc(50% - 6px); height:auto; border:1px solid var(--panel-line); border-radius:10px; box-shadow:none; }
+#nc-root [class*="-GridCardLink"] { display:flex; flex-direction:column-reverse; justify-content:flex-end; padding:16px; gap:16px; }
+#nc-root [class*="-GridCardLink"]:hover { background:#f1f6ff; }
+#nc-root [class*="-CardBody"] { height:auto; padding:0; margin:0; }
+#nc-root [class*="-CardBody"]::after { display:none; }
+#nc-root [data-testid="entry-card-image"] { height:140px; background-size:contain; margin:4px 16px; }
+/* Full-height editor route, with branding above the native save toolbar. */
+#nc-root [class*="-EditorContainer"] { min-width:0; height:100dvh; padding-top:152px; background:var(--panel-bg); }
+.emepel-editor-brand { position:absolute; top:0; left:0; width:100%; height:80px; display:flex; align-items:center; justify-content:space-between; gap:20px; padding:0 32px; border-top:4px solid var(--panel-navy); border-bottom:1px solid var(--panel-line); background:white; }
+.emepel-editor-brand-name { display:flex; align-items:center; gap:22px; }
+.emepel-logo { display:block; width:150px; height:auto; mix-blend-mode:multiply; }
+#nc-root [class*="-ToolbarContainer"] { top:80px; height:72px; min-width:0; box-shadow:none; border-bottom:1px solid var(--panel-line); padding:0 16px; }
+#nc-root [class*="-ToolbarSectionBackLink"] { border:0; padding:0 16px; }
+#nc-root [class*="-BackCollection"] { font-size:14px; font-weight:600; color:var(--panel-navy); }
+#nc-root [class*="-BackArrow"] { color:var(--panel-blue); }
+#nc-root [class*="-BackStatus"] { font-size:10px; line-height:1.4; letter-spacing:.03em; margin-top:5px; }
+#nc-root [class*="-ToolbarSectionMain"] { min-width:0; justify-content:flex-end; }
+#nc-root .emepel-editor-title { margin:0 auto 0 16px; font-size:18px; font-weight:700; line-height:1.4; }
+#nc-root [class*="-ToolbarSectionMeta"] { border:0; }
+#nc-root [class*="-PreviewButtonContainer"] { display:none; } /* Deploy previews aren't configured. */
+#nc-root :is([class*="-PublishButton"],[class*="-PublishedToolbarButton"],[class*="-SaveButton"]) { border-radius:7px; padding:0 20px; min-height:44px; background:var(--panel-blue); color:white; font-size:14px; font-weight:600; }
+#nc-root [class*="-PublishedToolbarButton"] { background:#eaf6ef; color:#26714a; }
+#nc-root :is([class*="-PublishButton"],[class*="-PublishedToolbarButton"]) { padding-right:34px; }
+#nc-root [class*="-NoPreviewContainer"] { background:transparent; border:0; box-shadow:none; }
+#nc-root [class*="-ControlPaneContainer"]:has(> [class*="-ControlContainer"]) { max-width:920px; padding:0 32px 40px; margin:28px auto 48px; background:white; border:1px solid var(--panel-line); border-radius:12px; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:24px; }
+#nc-root [class*="-ControlContainer"] { margin:0; min-width:0; }
+#nc-root [class*="-ControlPaneContainer"] > [class*="-ControlContainer"] { grid-column:1 / -1; }
+#nc-root [class*="-ControlPaneContainer"] > [data-emepel-field="category"],#nc-root [class*="-ControlPaneContainer"] > [data-emepel-field="brand"] { grid-column:auto; }
+#nc-root [class*="-ControlTopbar"] { margin-bottom:8px; align-items:start; gap:12px; }
+#nc-root [class*="-FieldLabel"] { padding:0; background:none; color:var(--panel-ink); font-size:14px; line-height:1.5; font-weight:600; text-transform:none; letter-spacing:0; }
+#nc-root [class*="-FieldLabel"] span { font-size:12px; font-weight:400; color:var(--panel-muted); }
+#nc-root [class*="-ControlHint"] { margin:0; padding:8px 0 0; color:var(--panel-muted); font-size:12px; line-height:1.6; }
+#nc-root [class*="-ControlContainer"] > :is(input,textarea) { border:1px solid #bccbdf; border-radius:7px; background:white; padding:11px 13px; color:var(--panel-ink); font-size:15px; line-height:1.5; min-height:46px; }
+#nc-root [class*="-ControlContainer"] > textarea { min-height:144px; resize:vertical; }
+#nc-root [class*="-ControlContainer"] > :is(input,textarea):focus { border-color:var(--panel-blue); box-shadow:0 0 0 3px #1469d419; }
+#nc-root [class*="-control"] { border-radius:7px; border-color:#bccbdf; min-height:46px; font-size:15px; background:white; }
+#nc-root [class*="-ControlErrorsList"] { font-size:12px; text-transform:none; line-height:1.5; }
+.emepel-form-section { margin:6px 0 24px; padding-top:28px; border-top:1px solid var(--panel-line); }
+[data-emepel-field="title"] > .emepel-form-section { border:0; margin-top:0; }
+#nc-root .emepel-form-section h2 { margin:0 0 7px; font-size:20px; font-weight:700; line-height:1.3; letter-spacing:-.3px; }
+.emepel-form-section p { margin:0; font-size:13px; line-height:1.6; color:var(--panel-muted); }
+#nc-root [class*="-ImageWrapper"] { background:white; }
+#nc-root [class*="-FileControl"] button,#nc-root [class*="-ImageControl"] button { font-size:13px; min-height:44px; }
+#nc-root [class*="-DropdownList"] { border:1px solid var(--panel-line); border-radius:8px; padding:6px; box-shadow:0 10px 32px #06245b16; }
+#nc-root [class*="-DropdownItem"] { font-size:13px; min-height:42px; border-radius:5px; }
+.panel-status { border-top:4px solid var(--panel-navy); }
+/* Decap mounts dialogs outside nc-root. Preserve virtualized card dimensions. */
+body [role="dialog"] { font-family:var(--panel-font); border-radius:12px; border-top:4px solid var(--panel-navy); }
+body [role="dialog"] [class*="-LibraryTitle"] { color:var(--panel-navy); font-size:22px; font-weight:700; }
+body [role="dialog"] :is(button,label,input) { font-family:var(--panel-font); font-size:13px; }
+body [role="dialog"] :is(button,.nc-fileUploadButton) { min-height:44px; border-radius:7px; }
+body [role="dialog"] .nc-fileUploadButton,body [role="dialog"] [class*="-InsertButton"]:not(:disabled) { background:var(--panel-blue); color:white; }
+body [role="dialog"] [class*="-SearchInput"] { background:white; border:1px solid var(--panel-line); border-radius:7px; height:44px; }
+body [role="dialog"] [class*="-CardImageWrapper"] { background:white; box-shadow:none; }
+body [role="dialog"] [class*="-CardImage"] { padding:16px; }
+body [role="dialog"] [class*="-CardText"] { font-size:13px; color:var(--panel-ink); font-weight:600; }
+body [role="dialog"] :is(button,label,input,[tabindex]):focus-visible { outline:3px solid var(--panel-blue); outline-offset:2px; }
+.guide-header { padding:24px max(24px,calc((100% - 1000px) / 2)); background:white; border-top:4px solid var(--panel-navy); border-bottom:1px solid var(--panel-line); display:flex; align-items:center; justify-content:space-between; gap:24px; }
+.guide-header img { width:160px; height:auto; mix-blend-mode:multiply; }
+.guide-header a { color:var(--panel-blue); font-size:14px; font-weight:600; }
+.guide { max-width:800px; margin:48px auto 72px; line-height:1.75; }
+.guide h1,.guide h2 { line-height:1.25; letter-spacing:-.5px; }
+.guide h1 { font-size:clamp(28px,5vw,38px); margin:16px 0; }
+.guide h2 { font-size:21px; margin:32px 0 14px; }
+.guide .intro { color:var(--panel-muted); font-size:17px; }
+.guide li { margin-block:12px; padding-left:6px; }
+.guide a { color:var(--panel-blue); }
+.guide aside { padding:20px 24px; border-left:3px solid var(--panel-blue); border-radius:0 8px 8px 0; background:white; }
+.guide table { width:100%; border-collapse:collapse; background:white; margin:20px 0; font-size:14px; }
+.guide th,.guide td { padding:14px 16px; text-align:left; border-bottom:1px solid var(--panel-line); vertical-align:top; }
+.guide th { color:var(--panel-navy); }
+.guide details { margin-top:28px; border-top:1px solid var(--panel-line); padding-top:20px; }
+.guide summary { cursor:pointer; color:var(--panel-navy); font-weight:600; }
+@media(min-width:1400px) { #nc-root [class*="-GridCard-card"] { flex-basis:calc(33.333% - 8px); } }
+@media(max-width:1100px) {
+  #nc-root [class*="-AppHeaderContent"] { padding:0 24px; gap:12px; }
+  #nc-root [class*="-AppHeaderLogo"] { gap:14px; margin-right:8px; }
+  #nc-root [class*="-AppHeaderLogo"] img { width:130px; }
+  #nc-root :is([class*="-AppHeaderNavLink"],[class*="-AppHeaderButton"]) { padding:12px; }
+  .emepel-brand-caption { padding-left:14px; font-size:12px; max-width:114px; }
+  #nc-root [class*="-CollectionContainer"] { padding:28px 24px; gap:24px; grid-template-columns:238px minmax(0,1fr); }
+}
+@media(max-width:800px) {
+  #nc-root [class*="-AppHeaderContent"] { display:flex; flex-wrap:wrap; justify-content:space-between; gap:0; padding:16px 20px 12px; }
+  #nc-root [class*="-AppHeaderContent"] > nav { width:100%; }
+  #nc-root [class*="-AppHeaderNavList"] { flex-wrap:wrap; justify-content:flex-start; gap:8px; }
+  #nc-root [class*="-AppHeaderLogo"] { width:100%; margin-bottom:12px; gap:16px; }
+  #nc-root [class*="-AppHeaderLogo"] img { width:128px; }
+  .emepel-brand-caption { max-width:none; }
+  #nc-root [class*="-AppHeaderActions"] { position:absolute; right:20px; bottom:12px; gap:10px; }
+  #nc-root [class*="-AppHeaderContent"] [class*="-SettingsWrapper"] { display:flex; position:fixed; top:18px; right:16px; }
+  .emepel-help-links { gap:12px; }
+  #nc-root .emepel-help-link { font-size:12px; }
+  #nc-root :is([class*="-AppHeaderNavLink"],[class*="-AppHeaderButton"]) { font-size:13px; padding:10px 12px; flex-direction:row; }
+  #nc-root :is([class*="-AppHeaderNavLink"],[class*="-AppHeaderButton"]) svg { display:none; }
+  #nc-root [class*="-CollectionContainer"] { display:block; padding:24px 20px; }
+  #nc-root [class*="-SidebarContainer"] { position:static; max-height:none; border:0; padding:0; background:none; margin-bottom:28px; }
+  #nc-root [class*="-SidebarHeading"],#nc-root .emepel-sidebar-help { display:none; }
+  #nc-root [class*="-SearchInput"] { font-size:14px; }
+  #nc-root [class*="-SidebarNavList"] { display:flex; margin:16px 0 0; gap:12px; }
+  #nc-root [class*="-SidebarNavList"] li { flex:1; }
+  #nc-root [class*="-SidebarNavLink"] { justify-content:center; margin:0; }
+  #nc-root [class*="-CollectionTopHeading"] { font-size:28px; }
+  #nc-root [class*="-ControlPaneContainer"]:has(> [class*="-ControlContainer"]) { margin:20px auto 32px; padding:0 22px 28px; }
+  .emepel-editor-brand { padding:0 20px; }
+  .emepel-editor-brand-name .emepel-brand-caption { display:none; }
+  #nc-root [class*="-ToolbarContainer"] { padding:0 4px; }
+  #nc-root [class*="-ToolbarSectionBackLink"] { padding:0 12px; }
+  #nc-root [class*="-ToolbarSectionMain"] { padding:0; }
+}
+@media(max-width:480px) {
+  #nc-root [class*="-ControlButton"] { padding:0 26px 0 10px; font-size:12px; }
+  #nc-root [class*="-ViewControlsSection"] { flex:0 0 80px; display:flex; gap:0; }
+  #nc-root [class*="-SearchResultHeading"] { font-size:23px; line-height:1.35; }
+  #nc-root .emepel-editor-title { position:absolute; width:1px; height:1px; margin:-1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+  #nc-root :is([class*="-AppHeaderNavLink"],[class*="-AppHeaderButton"]) :has(> svg) { display:none; }
+  #nc-root [class*="-AppHeaderContent"] { padding:16px 14px 10px; }
+  #nc-root [class*="-AppHeaderActions"] { right:14px; bottom:10px; }
+  #nc-root [class*="-AppHeaderNavList"] { gap:2px; }
+  #nc-root :is([class*="-AppHeaderNavLink"],[class*="-AppHeaderButton"]) { padding:10px; }
+  #nc-root [class*="-CollectionContainer"] { padding:22px 16px; }
+  #nc-root [class*="-CollectionTopRow"] { gap:16px; }
+  #nc-root [class*="-CollectionTopNewButton"] { width:100%; }
+  #nc-root [class*="-CollectionTopDescription"] { font-size:13px; }
+  #nc-root [class*="-ListCardLink"] { padding:18px 36px 18px 16px; }
+  #nc-root [class*="-ListCardLink"]::after { right:17px; }
+  .emepel-product-name { font-size:14px; }
+  .emepel-product-meta { gap:6px 12px; font-size:12px; }
+  #nc-root [class*="-GridCard-card"] { flex-basis:100%; }
+  .emepel-editor-brand { height:70px; padding:0 16px; gap:12px; }
+  .emepel-logo { width:122px; }
+  #nc-root [class*="-EditorContainer"] { padding-top:150px; }
+  #nc-root [class*="-ToolbarContainer"] { top:70px; height:80px; padding:0; }
+  #nc-root [class*="-ToolbarSectionMeta"] { padding:0 6px 0 0; }
+  #nc-root [class*="-BackArrow"] { display:none; }
+  #nc-root [class*="-BackCollection"] { font-size:12px; }
+  #nc-root [class*="-BackStatus"] { font-size:9px; }
+  #nc-root :is([class*="-PublishButton"],[class*="-PublishedToolbarButton"],[class*="-SaveButton"]) { margin:0 6px; padding:0 12px; font-size:12px; }
+  #nc-root :is([class*="-PublishButton"],[class*="-PublishedToolbarButton"]) { padding-right:30px; }
+  #nc-root [class*="-ControlPaneContainer"] { padding-left:12px; padding-right:12px; }
+  #nc-root [class*="-ControlPaneContainer"]:has(> [class*="-ControlContainer"]) { grid-template-columns:minmax(0,1fr); gap:22px; padding:0 18px 28px; margin-top:16px; }
+  #nc-root [class*="-ControlPaneContainer"] > [data-emepel-field] { grid-column:1 / -1; }
+  #nc-root [class*="-ControlContainer"] > :is(input,textarea),#nc-root [class*="-control"] { font-size:16px; }
+  #nc-root .emepel-form-section h2 { font-size:19px; }
+  .guide-header { padding:20px; }
+  .guide-header img { width:126px; }
+  .guide { margin-top:28px; }
+  .guide th,.guide td { padding:12px; }
+}
+@media(max-width:360px) {
+  #nc-root [class*="-AppHeaderLogo"] .emepel-brand-caption { display:none; }
+  #nc-root :is([class*="-AppHeaderNavLink"],[class*="-AppHeaderButton"]) { padding:10px 8px; font-size:12px; }
+  #nc-root [class*="-ToolbarSectionBackLink"] { flex:0 0 110px; width:110px; padding:0 10px; }
+  #nc-root [class*="-BackCollection"] { font-size:11px; line-height:1.4; white-space:normal; }
+  #nc-root [class*="-BackStatus"] { white-space:normal; max-width:90px; }
+}
+@media(prefers-reduced-motion:reduce) { #nc-root *,#nc-root *::before,#nc-root *::after { transition:none!important; scroll-behavior:auto!important; } }

@@ -1,0 +1,13 @@
+:root { color-scheme: light; }
+body { margin: 0; background: #f4f7fb; color: #10213c; font-family: "Segoe UI", Arial, sans-serif; }
+.panel-status { width: min(580px, calc(100% - 48px)); margin: 12vh auto; padding: 32px; background: #fff; box-sizing: border-box; border: 1px solid #dce4ef; border-radius: 12px; }
+.panel-status img { max-width: 100%; height: auto; }
+.panel-status h1 { color: #06245b; }
+.panel-status p { line-height: 1.65; }
+.panel-status a { color: #1469d4; }
+.panel-status .eyebrow { font-size: 12px; font-weight: 700; letter-spacing: .08em; margin-top: 32px; }
+.panel-status[hidden] { display: none; }
+.guide { max-width: 780px; width: calc(100% - 48px); margin: 56px auto; line-height: 1.7; }
+.guide h1, .guide h2 { color: #06245b; line-height: 1.2; }
+.guide li { margin-block: 10px; }
+.guide aside { padding: 20px; border-left: 4px solid #1469d4; background: white; }

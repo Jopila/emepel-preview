@@ -6,9 +6,11 @@
     <meta name="description" content="EMEPEL — soluções profissionais de higiene, atendimento regional e distribuição oficial Suzano Professional." />
     <meta name="theme-color" content="#06245b" />
     <title>EMEPEL | Higiene profissional</title>
-    <link rel="stylesheet" href="assets/css/styles.css?v=20261004-4" />
-    <script src="assets/js/main.js?v=20261004-4" defer></script>
-  </head>
+    <link rel="icon" type="image/jpeg" href="assets/images/brands/emepel.jpeg" />
+    <link rel="stylesheet" href="assets/css/styles.css?v=20261103" />
+    <script src="assets/js/main.js?v=20261103" defer></script>
+    <script src="assets/js/catalog.js?v=20261103" type="module"></script>
+  <meta name="robots" content="noindex,nofollow"><link rel="canonical" href="https://jopila.github.io/emepel-preview/"></head>
   <body>
     <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
 
@@ -61,8 +63,8 @@
             </div>
           </div>
 
-          <div class="hero-media reveal" aria-label="Produtos profissionais de higiene">
-            <img src="assets/images/content/hero-higiene.png" alt="Dispensers, papéis e toalhas para higiene profissional" fetchpriority="high" />
+          <div class="hero-media reveal">
+            <img src="assets/images/content/hero-produtos-catalogo.jpg" alt="Dispenser MOD Interfoliado, papel-toalha Scott Essential e sabonete Kleenex Dermo do catálogo EMEPEL" width="1254" height="1254" fetchpriority="high" />
           </div>
         </div>
       </section>
@@ -77,24 +79,28 @@
             </a>
           </div>
 
-          <div class="products-visual reveal" aria-hidden="true">
-            <img src="assets/images/content/solucoes-produtos.png" alt="" />
+          <div class="products-visual reveal">
+            <img src="assets/images/content/solucoes-produtos-catalogo.png" alt="Papel-toalha Scott Essential, sabonete Kleenex Dermo, dispenser MOD Interfoliado e panos WypAll X75 vendidos pela EMEPEL" width="724" height="2172" loading="lazy" decoding="async" />
           </div>
 
           <div class="solution-list">
             <article class="solution-item reveal">
+              <img class="solution-product" src="assets/images/products/scott-essential-30240527.png" alt="Papel-toalha Scott Essential" width="600" height="600" loading="lazy" decoding="async" />
               <svg aria-hidden="true" viewBox="0 0 48 48"><path d="M17 8h14v32H17zM31 12c5 0 8 4 8 8v17H31M20 13h8" /></svg>
               <div><h3>Papéis e toalhas</h3><p>Alta absorção e eficiência no uso diário.</p></div>
             </article>
             <article class="solution-item reveal">
+              <img class="solution-product" src="assets/images/products/kleenex-dermo-30228072.jpg" alt="Sabonete Kleenex Dermo" width="1000" height="1000" loading="lazy" decoding="async" />
               <svg aria-hidden="true" viewBox="0 0 48 48"><path d="M24 6c0 0-9 11-9 18a9 9 0 0 0 18 0C33 17 24 6 24 6zM11 38c5-4 9-4 13-1 4 3 8 3 13-1" /></svg>
               <div><h3>Sabonetes e cuidados</h3><p>Higiene das mãos com qualidade profissional.</p></div>
             </article>
             <article class="solution-item reveal">
+              <img class="solution-product" src="assets/images/products/28125827.png" alt="Dispenser MOD Interfoliado para toalhas" width="250" height="250" loading="lazy" decoding="async" />
               <svg aria-hidden="true" viewBox="0 0 48 48"><rect x="14" y="6" width="20" height="29" rx="5"/><path d="M19 35v6h10v-6M24 16v8" /></svg>
               <div><h3>Dispensers</h3><p>Sistemas práticos para consumo mais controlado.</p></div>
             </article>
             <article class="solution-item reveal">
+              <img class="solution-product" src="assets/images/products/30243089.png" alt="Panos de limpeza WypAll X75 Força Max" width="1000" height="1000" loading="lazy" decoding="async" />
               <svg aria-hidden="true" viewBox="0 0 48 48"><path d="M11 20h23l-3 20H14l-3-20zM16 20c0-6 3-10 8-10s8 4 8 10M36 8l-9 28" /></svg>
               <div><h3>Limpeza profissional</h3><p>Soluções para manter cada ambiente bem cuidado.</p></div>
             </article>
@@ -107,135 +113,647 @@
           <div class="showcase-header reveal">
             <div>
               <span class="showcase-rule" aria-hidden="true"></span>
-              <h2 id="produtos-title">Conheça a linha<br /> Suzano Professional.</h2>
+              <h2 id="produtos-title" tabindex="-1">Conheça a linha<br /> Suzano Professional.</h2>
               <p>Soluções para higiene, cuidado e limpeza profissional, organizadas para facilitar sua escolha.</p>
             </div>
 
+            <div class="catalog-search">
+              <label for="product-search">Encontre o produto certo para sua empresa</label>
+              <div class="catalog-search-row">
+                <input id="product-search" type="search" placeholder="Busque pelo nome, código ou marca" autocomplete="off" data-product-search />
+                <button type="button" class="button button-secondary" data-search-clear hidden>Limpar filtros</button>
+              </div>
+            </div>
             <div class="product-filters" role="group" aria-label="Filtrar produtos por categoria" data-product-filters>
               <button class="product-filter is-active" type="button" data-filter="todos" aria-pressed="true">Todos</button>
-              <button class="product-filter" type="button" data-filter="toalhas" aria-pressed="false">Toalhas</button>
-              <button class="product-filter" type="button" data-filter="papeis" aria-pressed="false">Papéis higiênicos</button>
-              <button class="product-filter" type="button" data-filter="sabonetes" aria-pressed="false">Sabonetes</button>
-              <button class="product-filter" type="button" data-filter="dispensers" aria-pressed="false">Dispensers</button>
-              <button class="product-filter" type="button" data-filter="panos" aria-pressed="false">Panos</button>
+<button class="product-filter" type="button" data-filter="toalhas" aria-pressed="false">Toalhas</button>
+<button class="product-filter" type="button" data-filter="papeis" aria-pressed="false">Papéis higiênicos</button>
+<button class="product-filter" type="button" data-filter="sabonetes" aria-pressed="false">Sabonetes e cuidados</button>
+<button class="product-filter" type="button" data-filter="antissepticos" aria-pressed="false">Antissépticos</button>
+<button class="product-filter" type="button" data-filter="dispensers" aria-pressed="false">Dispensers</button>
+<button class="product-filter" type="button" data-filter="panos" aria-pressed="false">Panos de limpeza</button>
+<button class="product-filter" type="button" data-filter="acessorios" aria-pressed="false">Acessórios e complementos</button>
             </div>
           </div>
-
-          <p class="sr-only" aria-live="polite" data-filter-status>7 produtos exibidos.</p>
-
-          <div class="product-grid" data-product-grid>
-            <article class="product-card product-card-featured reveal" data-product-category="toalhas">
-              <div class="product-image product-image-featured">
-                <img src="assets/images/products/kleenex-supreme-30228378.png" alt="Caixa e pacote da toalha interfoliada Kleenex Supreme" loading="lazy" />
-              </div>
-              <div class="product-card-body">
-                <span class="product-category">Toalha interfoliada</span>
-                <h3>Kleenex Supreme</h3>
-                <p class="product-measure">150 folhas por pacote</p>
-                <span class="product-code">Cód. 30228378</span>
-                <a class="button button-whatsapp" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20do%20Kleenex%20Supreme%20%28c%C3%B3d.%2030228378%29." target="_blank" rel="noreferrer">
-                  <svg class="whatsapp-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z" /></svg>
-                  Solicitar orçamento
-                </a>
-              </div>
-            </article>
-
-            <article class="product-card reveal" data-product-category="toalhas">
-              <div class="product-image product-image-compact">
-                <img src="assets/images/products/scott-essential-30240527.png" alt="Pacote da toalha interfoliada Scott Essential" loading="lazy" />
-              </div>
-              <div class="product-card-body">
-                <span class="product-category">Toalha interfoliada</span>
-                <h3>Scott Essential</h3>
-                <p>200 folhas por pacote</p>
-                <span class="product-code">Cód. 30240527</span>
-                <a class="product-link" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20do%20Scott%20Essential%20%28c%C3%B3d.%2030240527%29." target="_blank" rel="noreferrer" aria-label="Solicitar orçamento do Scott Essential">
-                  Solicitar orçamento
-                  <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
-                </a>
-              </div>
-            </article>
-
-            <article class="product-card reveal" data-product-category="papeis">
-              <div class="product-image product-image-compact">
-                <img src="assets/images/products/neve-rolo-30227926.png" alt="Rolo de papel higiênico Neve de 250 metros" loading="lazy" />
-              </div>
-              <div class="product-card-body">
-                <span class="product-category">Papel higiênico</span>
-                <h3>Neve Rolo</h3>
-                <p>Folha dupla · 250 m</p>
-                <span class="product-code">Cód. 30227926</span>
-                <a class="product-link" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20do%20Neve%20Rolo%20250%20m%20%28c%C3%B3d.%2030227926%29." target="_blank" rel="noreferrer" aria-label="Solicitar orçamento do Neve Rolo 250 metros">
-                  Solicitar orçamento
-                  <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
-                </a>
-              </div>
-            </article>
-
-            <article class="product-card reveal" data-product-category="sabonetes">
-              <div class="product-image">
-                <img src="assets/images/products/kleenex-dermo-30228072.jpg" alt="Caixa e refil do sabonete em espuma Kleenex Dermo" loading="lazy" />
-              </div>
-              <div class="product-card-body">
-                <span class="product-category">Sabonete em espuma</span>
-                <h3>Kleenex Dermo</h3>
-                <p>6 refis de 800 ml</p>
-                <span class="product-code">Cód. 30228072</span>
-                <a class="product-link" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20do%20Kleenex%20Dermo%20%28c%C3%B3d.%2030228072%29." target="_blank" rel="noreferrer" aria-label="Solicitar orçamento do Kleenex Dermo">
-                  Solicitar orçamento
-                  <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
-                </a>
-              </div>
-            </article>
-
-            <article class="product-card reveal" data-product-category="dispensers">
-              <div class="product-image">
-                <img src="assets/images/products/mod-rolo-jumbo-30217689.jpg" alt="Dispenser MOD para papel higiênico em rolo jumbo" loading="lazy" />
-              </div>
-              <div class="product-card-body">
-                <span class="product-category">Dispenser</span>
-                <h3>MOD Rolo Jumbo</h3>
-                <p>Papel higiênico em rolo</p>
-                <span class="product-code">Cód. 30217689</span>
-                <a class="product-link" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20do%20dispenser%20MOD%20Rolo%20Jumbo%20%28c%C3%B3d.%2030217689%29." target="_blank" rel="noreferrer" aria-label="Solicitar orçamento do dispenser MOD Rolo Jumbo">
-                  Solicitar orçamento
-                  <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
-                </a>
-              </div>
-            </article>
-
-            <article class="product-card reveal" data-product-category="sabonetes">
-              <div class="product-image">
-                <img src="assets/images/products/scott-sabonete-spray-30228094.jpg" alt="Caixa e refis do sabonete em spray Scott" loading="lazy" />
-              </div>
-              <div class="product-card-body">
-                <span class="product-category">Sabonete em spray</span>
-                <h3>Scott Sabonete</h3>
-                <p>6 refis de 800 ml</p>
-                <span class="product-code">Cód. 30228094</span>
-                <a class="product-link" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20do%20Sabonete%20em%20Spray%20Scott%20%28c%C3%B3d.%2030228094%29." target="_blank" rel="noreferrer" aria-label="Solicitar orçamento do sabonete em spray Scott">
-                  Solicitar orçamento
-                  <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
-                </a>
-              </div>
-            </article>
-
-            <article class="product-card reveal" data-product-category="panos">
-              <div class="product-image">
-                <img src="assets/images/products/wypall-x60-30243063.png" alt="Rolo de panos de limpeza WypAll X60 Jumbo" loading="lazy" />
-              </div>
-              <div class="product-card-body">
-                <span class="product-category">Pano de limpeza</span>
-                <h3>WypAll X60 Jumbo</h3>
-                <p>Rolo com 890 panos</p>
-                <span class="product-code">Cód. 30243063</span>
-                <a class="product-link" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20do%20WypAll%20X60%20Jumbo%20%28c%C3%B3d.%2030243063%29." target="_blank" rel="noreferrer" aria-label="Solicitar orçamento do WypAll X60 Jumbo">
-                  Solicitar orçamento
-                  <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
-                </a>
-              </div>
-            </article>
+          <p class="catalog-status" role="status" aria-live="polite" data-filter-status>101 produtos encontrados.</p>
+          <div class="product-grid catalog-grid" data-product-grid>
+            <article class="product-card" data-product-category="toalhas" data-product-search="Kleenex Supreme 30228378 Kleenex Toalha interfoliada · 150 folhas por pacote Toalhas">
+    <a class="product-image" href="/emepel-preview/produtos/kleenex-supreme-30228378/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/kleenex-supreme-30228378.png" alt="Caixa e pacote da toalha interfoliada Kleenex Supreme" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Toalhas · Destaque</span>
+    <h3><a href="/emepel-preview/produtos/kleenex-supreme-30228378/">Kleenex Supreme</a></h3><p>Toalha interfoliada · 150 folhas por pacote</p><span class="product-code">Cód. 30228378</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/kleenex-supreme-30228378/" aria-label="Ver detalhes de Kleenex Supreme">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Kleenex%20Supreme%20(c%C3%B3d.%2030228378)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Kleenex Supreme">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="toalhas" data-product-search="Scott Essential 30240527 Scott Toalha interfoliada · 200 folhas por pacote Toalhas">
+    <a class="product-image" href="/emepel-preview/produtos/scott-essential-30240527/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/scott-essential-30240527.png" alt="Pacote da toalha interfoliada Scott Essential" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Toalhas</span>
+    <h3><a href="/emepel-preview/produtos/scott-essential-30240527/">Scott Essential</a></h3><p>Toalha interfoliada · 200 folhas por pacote</p><span class="product-code">Cód. 30240527</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/scott-essential-30240527/" aria-label="Ver detalhes de Scott Essential">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Scott%20Essential%20(c%C3%B3d.%2030240527)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Scott Essential">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="papeis" data-product-search="Neve Rolo 30227926 Neve Papel higiênico · folha dupla · 250 m Papéis higiênicos">
+    <a class="product-image" href="/emepel-preview/produtos/neve-rolo-30227926/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/neve-rolo-30227926.png" alt="Rolo de papel higiênico Neve de 250 metros" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Papéis higiênicos</span>
+    <h3><a href="/emepel-preview/produtos/neve-rolo-30227926/">Neve Rolo</a></h3><p>Papel higiênico · folha dupla · 250 m</p><span class="product-code">Cód. 30227926</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/neve-rolo-30227926/" aria-label="Ver detalhes de Neve Rolo">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Neve%20Rolo%20(c%C3%B3d.%2030227926)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Neve Rolo">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="sabonetes" data-product-search="Kleenex Dermo 30228072 Kleenex Sabonete em espuma · refil de 800 ml Sabonetes e cuidados">
+    <a class="product-image" href="/emepel-preview/produtos/kleenex-dermo-30228072/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/kleenex-dermo-30228072.jpg" alt="Caixa e refil do sabonete em espuma Kleenex Dermo" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Sabonetes e cuidados</span>
+    <h3><a href="/emepel-preview/produtos/kleenex-dermo-30228072/">Kleenex Dermo</a></h3><p>Sabonete em espuma · refil de 800 ml</p><span class="product-code">Cód. 30228072</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/kleenex-dermo-30228072/" aria-label="Ver detalhes de Kleenex Dermo">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Kleenex%20Dermo%20(c%C3%B3d.%2030228072)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Kleenex Dermo">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="sabonetes" data-product-search="Scott Sabonete Spray 30228094 Scott Sabonete em spray · refil de 800 ml Sabonetes e cuidados">
+    <a class="product-image" href="/emepel-preview/produtos/scott-sabonete-spray-30228094/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/scott-sabonete-spray-30228094.jpg" alt="Refil de sabonete Scott em spray" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Sabonetes e cuidados</span>
+    <h3><a href="/emepel-preview/produtos/scott-sabonete-spray-30228094/">Scott Sabonete Spray</a></h3><p>Sabonete em spray · refil de 800 ml</p><span class="product-code">Cód. 30228094</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/scott-sabonete-spray-30228094/" aria-label="Ver detalhes de Scott Sabonete Spray">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Scott%20Sabonete%20Spray%20(c%C3%B3d.%2030228094)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Scott Sabonete Spray">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="panos" data-product-search="WypAll X60 30243063 WypAll Pano de limpeza · rolo jumbo com 890 panos Panos de limpeza">
+    <a class="product-image" href="/emepel-preview/produtos/wypall-x60-30243063/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/wypall-x60-30243063.png" alt="Embalagem de panos de limpeza WypAll X60" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Panos de limpeza</span>
+    <h3><a href="/emepel-preview/produtos/wypall-x60-30243063/">WypAll X60</a></h3><p>Pano de limpeza · rolo jumbo com 890 panos</p><span class="product-code">Cód. 30243063</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/wypall-x60-30243063/" aria-label="Ver detalhes de WypAll X60">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20WypAll%20X60%20(c%C3%B3d.%2030243063)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de WypAll X60">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="antissepticos" data-product-search="Álcool Gel Auto 1L 30242117 Suzano Professional Álcool em gel Antissépticos">
+    <a class="product-image is-small" href="/emepel-preview/produtos/30242117/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30242117.png" alt="Álcool Gel Auto 1L — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Antissépticos</span>
+    <h3><a href="/emepel-preview/produtos/30242117/">Álcool Gel Auto 1L</a></h3><p>Álcool em gel</p><span class="product-code">Cód. 30242117</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30242117/" aria-label="Ver detalhes de Álcool Gel Auto 1L">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20%C3%81lcool%20Gel%20Auto%201L%20(c%C3%B3d.%2030242117)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Álcool Gel Auto 1L">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser Acrílico WypAll - comodato 28125837 WypAll Panos dobrados · comodato Dispensers">
+    <a class="product-image is-small" href="/emepel-preview/produtos/28125837/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28125837.png" alt="Dispenser Acrílico WypAll — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28125837/">Dispenser Acrílico WypAll - comodato</a></h3><p>Panos dobrados · comodato</p><span class="product-code">Cód. 28125837</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28125837/" aria-label="Ver detalhes de Dispenser Acrílico WypAll - comodato">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20Acr%C3%ADlico%20WypAll%20-%20comodato%20(c%C3%B3d.%2028125837)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser Acrílico WypAll - comodato">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser Acrílico WypAll - revenda 28125794 WypAll Panos dobrados · revenda Dispensers">
+    <a class="product-image is-small" href="/emepel-preview/produtos/28125794/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28125837.png" alt="Dispenser Acrílico WypAll — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28125794/">Dispenser Acrílico WypAll - revenda</a></h3><p>Panos dobrados · revenda</p><span class="product-code">Cód. 28125794</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28125794/" aria-label="Ver detalhes de Dispenser Acrílico WypAll - revenda">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20Acr%C3%ADlico%20WypAll%20-%20revenda%20(c%C3%B3d.%2028125794)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser Acrílico WypAll - revenda">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser Antisséptico Gel Eletrônico - comodato 28125835 mod Antisséptico em gel automático · comodato Dispensers">
+    <a class="product-image" href="/emepel-preview/produtos/28125835/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28125835.png" alt="Dispenser Antisséptico Gel Eletrônico — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28125835/">Dispenser Antisséptico Gel Eletrônico - comodato</a></h3><p>Antisséptico em gel automático · comodato</p><span class="product-code">Cód. 28125835</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28125835/" aria-label="Ver detalhes de Dispenser Antisséptico Gel Eletrônico - comodato">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20Antiss%C3%A9ptico%20Gel%20Eletr%C3%B4nico%20-%20comodato%20(c%C3%B3d.%2028125835)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser Antisséptico Gel Eletrônico - comodato">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser Antisséptico Gel Eletrônico - revenda 28125792 Suzano Professional Antisséptico em gel automático · revenda Dispensers">
+    <a class="product-image" href="/emepel-preview/produtos/28125792/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28125835.png" alt="Dispenser Antisséptico Gel Eletrônico — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28125792/">Dispenser Antisséptico Gel Eletrônico - revenda</a></h3><p>Antisséptico em gel automático · revenda</p><span class="product-code">Cód. 28125792</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28125792/" aria-label="Ver detalhes de Dispenser Antisséptico Gel Eletrônico - revenda">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20Antiss%C3%A9ptico%20Gel%20Eletr%C3%B4nico%20-%20revenda%20(c%C3%B3d.%2028125792)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser Antisséptico Gel Eletrônico - revenda">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser Higienizador de Assento - comodato 28125829 mod Higienizador de assento · comodato Dispensers">
+    <a class="product-image" href="/emepel-preview/produtos/28125829/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28125829.png" alt="Dispenser Higienizador de Assento — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28125829/">Dispenser Higienizador de Assento - comodato</a></h3><p>Higienizador de assento · comodato</p><span class="product-code">Cód. 28125829</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28125829/" aria-label="Ver detalhes de Dispenser Higienizador de Assento - comodato">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20Higienizador%20de%20Assento%20-%20comodato%20(c%C3%B3d.%2028125829)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser Higienizador de Assento - comodato">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser Higienizador de Assento - revenda 28125786 Suzano Professional Higienizador de assento · revenda Dispensers">
+    <a class="product-image" href="/emepel-preview/produtos/28125786/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28125829.png" alt="Dispenser Higienizador de Assento — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28125786/">Dispenser Higienizador de Assento - revenda</a></h3><p>Higienizador de assento · revenda</p><span class="product-code">Cód. 28125786</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28125786/" aria-label="Ver detalhes de Dispenser Higienizador de Assento - revenda">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20Higienizador%20de%20Assento%20-%20revenda%20(c%C3%B3d.%2028125786)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser Higienizador de Assento - revenda">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser MOD Antisséptico Spray 300ml - comodato 28125820 MOD Antisséptico em spray 300 ml · comodato Dispensers">
+    <a class="product-image" href="/emepel-preview/produtos/28125820/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28125820.png" alt="Dispenser MOD Antisséptico Spray 300ml — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28125820/">Dispenser MOD Antisséptico Spray 300ml - comodato</a></h3><p>Antisséptico em spray 300 ml · comodato</p><span class="product-code">Cód. 28125820</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28125820/" aria-label="Ver detalhes de Dispenser MOD Antisséptico Spray 300ml - comodato">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20MOD%20Antiss%C3%A9ptico%20Spray%20300ml%20-%20comodato%20(c%C3%B3d.%2028125820)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser MOD Antisséptico Spray 300ml - comodato">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser MOD Antisséptico Spray 300ml - revenda 28125777 MOD Antisséptico em spray 300 ml · revenda Dispensers">
+    <a class="product-image" href="/emepel-preview/produtos/28125777/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28125820.png" alt="Dispenser MOD Antisséptico Spray 300ml — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28125777/">Dispenser MOD Antisséptico Spray 300ml - revenda</a></h3><p>Antisséptico em spray 300 ml · revenda</p><span class="product-code">Cód. 28125777</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28125777/" aria-label="Ver detalhes de Dispenser MOD Antisséptico Spray 300ml - revenda">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20MOD%20Antiss%C3%A9ptico%20Spray%20300ml%20-%20revenda%20(c%C3%B3d.%2028125777)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser MOD Antisséptico Spray 300ml - revenda">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser MOD Antisséptico Spray 800ml - comodato 28125823 MOD Antisséptico em spray 800 ml · comodato Dispensers">
+    <a class="product-image" href="/emepel-preview/produtos/28125823/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28125823.png" alt="Dispenser MOD Antisséptico Spray 800ml — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28125823/">Dispenser MOD Antisséptico Spray 800ml - comodato</a></h3><p>Antisséptico em spray 800 ml · comodato</p><span class="product-code">Cód. 28125823</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28125823/" aria-label="Ver detalhes de Dispenser MOD Antisséptico Spray 800ml - comodato">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20MOD%20Antiss%C3%A9ptico%20Spray%20800ml%20-%20comodato%20(c%C3%B3d.%2028125823)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser MOD Antisséptico Spray 800ml - comodato">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser MOD Antisséptico Spray 800ml - revenda 28125780 MOD Antisséptico em spray 800 ml · revenda Dispensers">
+    <a class="product-image" href="/emepel-preview/produtos/28125780/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28125823.png" alt="Dispenser MOD Antisséptico Spray 800ml — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28125780/">Dispenser MOD Antisséptico Spray 800ml - revenda</a></h3><p>Antisséptico em spray 800 ml · revenda</p><span class="product-code">Cód. 28125780</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28125780/" aria-label="Ver detalhes de Dispenser MOD Antisséptico Spray 800ml - revenda">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20MOD%20Antiss%C3%A9ptico%20Spray%20800ml%20-%20revenda%20(c%C3%B3d.%2028125780)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser MOD Antisséptico Spray 800ml - revenda">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser MOD Hands Free Manual / MOD Autocorte Manual - comodato 28125816 MOD Toalha de mão em rolo · comodato Dispensers">
+    <a class="product-image" href="/emepel-preview/produtos/28125816/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28125816.png" alt="Dispenser MOD Hands Free Manual / MOD Autocorte Manual — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28125816/">Dispenser MOD Hands Free Manual / MOD Autocorte Manual - comodato</a></h3><p>Toalha de mão em rolo · comodato</p><span class="product-code">Cód. 28125816</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28125816/" aria-label="Ver detalhes de Dispenser MOD Hands Free Manual / MOD Autocorte Manual - comodato">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20MOD%20Hands%20Free%20Manual%20%2F%20MOD%20Autocorte%20Manual%20-%20comodato%20(c%C3%B3d.%2028125816)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser MOD Hands Free Manual / MOD Autocorte Manual - comodato">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser MOD Hands Free Manual / MOD Autocorte Manual - revenda 28125773 MOD Toalha de mão em rolo · revenda Dispensers">
+    <a class="product-image" href="/emepel-preview/produtos/28125773/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28125816.png" alt="Dispenser MOD Hands Free Manual / MOD Autocorte Manual — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28125773/">Dispenser MOD Hands Free Manual / MOD Autocorte Manual - revenda</a></h3><p>Toalha de mão em rolo · revenda</p><span class="product-code">Cód. 28125773</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28125773/" aria-label="Ver detalhes de Dispenser MOD Hands Free Manual / MOD Autocorte Manual - revenda">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20MOD%20Hands%20Free%20Manual%20%2F%20MOD%20Autocorte%20Manual%20-%20revenda%20(c%C3%B3d.%2028125773)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser MOD Hands Free Manual / MOD Autocorte Manual - revenda">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser MOD Interfoliado - Papel higiênico - comodato 28125822 MOD Papel higiênico interfoliado · comodato Dispensers">
+    <a class="product-image is-small" href="/emepel-preview/produtos/28125822/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28125822.png" alt="Dispenser MOD Interfoliado - Papel higiênico — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28125822/">Dispenser MOD Interfoliado - Papel higiênico - comodato</a></h3><p>Papel higiênico interfoliado · comodato</p><span class="product-code">Cód. 28125822</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28125822/" aria-label="Ver detalhes de Dispenser MOD Interfoliado - Papel higiênico - comodato">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20MOD%20Interfoliado%20-%20Papel%20higi%C3%AAnico%20-%20comodato%20(c%C3%B3d.%2028125822)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser MOD Interfoliado - Papel higiênico - comodato">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser MOD Interfoliado - Papel higiênico - revenda 28125779 MOD Papel higiênico interfoliado · revenda Dispensers">
+    <a class="product-image is-small" href="/emepel-preview/produtos/28125779/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28125822.png" alt="Dispenser MOD Interfoliado - Papel higiênico — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28125779/">Dispenser MOD Interfoliado - Papel higiênico - revenda</a></h3><p>Papel higiênico interfoliado · revenda</p><span class="product-code">Cód. 28125779</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28125779/" aria-label="Ver detalhes de Dispenser MOD Interfoliado - Papel higiênico - revenda">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20MOD%20Interfoliado%20-%20Papel%20higi%C3%AAnico%20-%20revenda%20(c%C3%B3d.%2028125779)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser MOD Interfoliado - Papel higiênico - revenda">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser MOD Interfoliado - Toalha - comodato 28125827 MOD Toalha de mão interfoliada · comodato Dispensers">
+    <a class="product-image" href="/emepel-preview/produtos/28125827/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28125827.png" alt="Dispenser MOD Interfoliado - Toalha — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28125827/">Dispenser MOD Interfoliado - Toalha - comodato</a></h3><p>Toalha de mão interfoliada · comodato</p><span class="product-code">Cód. 28125827</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28125827/" aria-label="Ver detalhes de Dispenser MOD Interfoliado - Toalha - comodato">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20MOD%20Interfoliado%20-%20Toalha%20-%20comodato%20(c%C3%B3d.%2028125827)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser MOD Interfoliado - Toalha - comodato">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser MOD Interfoliado - Toalha - revenda 28125784 MOD Toalha de mão interfoliada · revenda Dispensers">
+    <a class="product-image" href="/emepel-preview/produtos/28125784/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28125827.png" alt="Dispenser MOD Interfoliado - Toalha — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28125784/">Dispenser MOD Interfoliado - Toalha - revenda</a></h3><p>Toalha de mão interfoliada · revenda</p><span class="product-code">Cód. 28125784</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28125784/" aria-label="Ver detalhes de Dispenser MOD Interfoliado - Toalha - revenda">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20MOD%20Interfoliado%20-%20Toalha%20-%20revenda%20(c%C3%B3d.%2028125784)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser MOD Interfoliado - Toalha - revenda">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser MOD Rolo Jumbo - comodato 28125826 MOD Papel higiênico em rolo · comodato Dispensers">
+    <a class="product-image is-small" href="/emepel-preview/produtos/28125826/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28125826.png" alt="Dispenser MOD Rolo Jumbo — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28125826/">Dispenser MOD Rolo Jumbo - comodato</a></h3><p>Papel higiênico em rolo · comodato</p><span class="product-code">Cód. 28125826</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28125826/" aria-label="Ver detalhes de Dispenser MOD Rolo Jumbo - comodato">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20MOD%20Rolo%20Jumbo%20-%20comodato%20(c%C3%B3d.%2028125826)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser MOD Rolo Jumbo - comodato">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser MOD Rolo Jumbo - revenda 28125783 MOD Papel higiênico em rolo · revenda Dispensers">
+    <a class="product-image is-small" href="/emepel-preview/produtos/28125783/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28125826.png" alt="Dispenser MOD Rolo Jumbo — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28125783/">Dispenser MOD Rolo Jumbo - revenda</a></h3><p>Papel higiênico em rolo · revenda</p><span class="product-code">Cód. 28125783</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28125783/" aria-label="Ver detalhes de Dispenser MOD Rolo Jumbo - revenda">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20MOD%20Rolo%20Jumbo%20-%20revenda%20(c%C3%B3d.%2028125783)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser MOD Rolo Jumbo - revenda">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser MOD Sabonete Espuma Eletrônico - comodato 28125825 MOD Sabonete em espuma automático · comodato Dispensers">
+    <a class="product-image is-small" href="/emepel-preview/produtos/28125825/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28125825.png" alt="Dispenser MOD Sabonete Espuma Eletrônico — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28125825/">Dispenser MOD Sabonete Espuma Eletrônico - comodato</a></h3><p>Sabonete em espuma automático · comodato</p><span class="product-code">Cód. 28125825</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28125825/" aria-label="Ver detalhes de Dispenser MOD Sabonete Espuma Eletrônico - comodato">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20MOD%20Sabonete%20Espuma%20Eletr%C3%B4nico%20-%20comodato%20(c%C3%B3d.%2028125825)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser MOD Sabonete Espuma Eletrônico - comodato">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser MOD Sabonete Espuma Eletrônico - revenda 28125782 MOD Sabonete em espuma automático · revenda Dispensers">
+    <a class="product-image is-small" href="/emepel-preview/produtos/28125782/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28125825.png" alt="Dispenser MOD Sabonete Espuma Eletrônico — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28125782/">Dispenser MOD Sabonete Espuma Eletrônico - revenda</a></h3><p>Sabonete em espuma automático · revenda</p><span class="product-code">Cód. 28125782</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28125782/" aria-label="Ver detalhes de Dispenser MOD Sabonete Espuma Eletrônico - revenda">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20MOD%20Sabonete%20Espuma%20Eletr%C3%B4nico%20-%20revenda%20(c%C3%B3d.%2028125782)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser MOD Sabonete Espuma Eletrônico - revenda">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser MOD Sabonete Espuma Manual - comodato 28125824 MOD Sabonete em espuma manual · comodato Dispensers">
+    <a class="product-image is-small" href="/emepel-preview/produtos/28125824/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28125824.png" alt="Dispenser MOD Sabonete Espuma Manual — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28125824/">Dispenser MOD Sabonete Espuma Manual - comodato</a></h3><p>Sabonete em espuma manual · comodato</p><span class="product-code">Cód. 28125824</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28125824/" aria-label="Ver detalhes de Dispenser MOD Sabonete Espuma Manual - comodato">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20MOD%20Sabonete%20Espuma%20Manual%20-%20comodato%20(c%C3%B3d.%2028125824)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser MOD Sabonete Espuma Manual - comodato">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser MOD Sabonete Espuma Manual - revenda 28125781 MOD Sabonete em espuma manual · revenda Dispensers">
+    <a class="product-image is-small" href="/emepel-preview/produtos/28125781/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28125824.png" alt="Dispenser MOD Sabonete Espuma Manual — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28125781/">Dispenser MOD Sabonete Espuma Manual - revenda</a></h3><p>Sabonete em espuma manual · revenda</p><span class="product-code">Cód. 28125781</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28125781/" aria-label="Ver detalhes de Dispenser MOD Sabonete Espuma Manual - revenda">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20MOD%20Sabonete%20Espuma%20Manual%20-%20revenda%20(c%C3%B3d.%2028125781)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser MOD Sabonete Espuma Manual - revenda">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser MOD Sabonete Spray 400ml - comodato 28125818 MOD Sabonete em spray 400 ml · comodato Dispensers">
+    <a class="product-image is-small" href="/emepel-preview/produtos/28125818/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28125818.png" alt="Dispenser MOD Sabonete Spray 400ml — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28125818/">Dispenser MOD Sabonete Spray 400ml - comodato</a></h3><p>Sabonete em spray 400 ml · comodato</p><span class="product-code">Cód. 28125818</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28125818/" aria-label="Ver detalhes de Dispenser MOD Sabonete Spray 400ml - comodato">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20MOD%20Sabonete%20Spray%20400ml%20-%20comodato%20(c%C3%B3d.%2028125818)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser MOD Sabonete Spray 400ml - comodato">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser MOD Sabonete Spray 400ml - revenda 28125775 MOD Sabonete em spray 400 ml · revenda Dispensers">
+    <a class="product-image is-small" href="/emepel-preview/produtos/28125775/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28125818.png" alt="Dispenser MOD Sabonete Spray 400ml — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28125775/">Dispenser MOD Sabonete Spray 400ml - revenda</a></h3><p>Sabonete em spray 400 ml · revenda</p><span class="product-code">Cód. 28125775</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28125775/" aria-label="Ver detalhes de Dispenser MOD Sabonete Spray 400ml - revenda">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20MOD%20Sabonete%20Spray%20400ml%20-%20revenda%20(c%C3%B3d.%2028125775)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser MOD Sabonete Spray 400ml - revenda">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser MOD Sabonete Spray 800ml - comodato 28125819 MOD Sabonete em spray 800 ml · comodato Dispensers">
+    <a class="product-image is-small" href="/emepel-preview/produtos/28125819/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28125819.png" alt="Dispenser MOD Sabonete Spray 800ml — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28125819/">Dispenser MOD Sabonete Spray 800ml - comodato</a></h3><p>Sabonete em spray 800 ml · comodato</p><span class="product-code">Cód. 28125819</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28125819/" aria-label="Ver detalhes de Dispenser MOD Sabonete Spray 800ml - comodato">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20MOD%20Sabonete%20Spray%20800ml%20-%20comodato%20(c%C3%B3d.%2028125819)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser MOD Sabonete Spray 800ml - comodato">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser MOD Sabonete Spray 800ml - revenda 28125776 MOD Sabonete em spray 800 ml · revenda Dispensers">
+    <a class="product-image is-small" href="/emepel-preview/produtos/28125776/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28125819.png" alt="Dispenser MOD Sabonete Spray 800ml — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28125776/">Dispenser MOD Sabonete Spray 800ml - revenda</a></h3><p>Sabonete em spray 800 ml · revenda</p><span class="product-code">Cód. 28125776</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28125776/" aria-label="Ver detalhes de Dispenser MOD Sabonete Spray 800ml - revenda">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20MOD%20Sabonete%20Spray%20800ml%20-%20revenda%20(c%C3%B3d.%2028125776)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser MOD Sabonete Spray 800ml - revenda">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser Protetor de Assento - comodato 28125834 mod Protetor de assento · comodato Dispensers">
+    <a class="product-image" href="/emepel-preview/produtos/28125834/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28125834.png" alt="Dispenser Protetor de Assento — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28125834/">Dispenser Protetor de Assento - comodato</a></h3><p>Protetor de assento · comodato</p><span class="product-code">Cód. 28125834</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28125834/" aria-label="Ver detalhes de Dispenser Protetor de Assento - comodato">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20Protetor%20de%20Assento%20-%20comodato%20(c%C3%B3d.%2028125834)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser Protetor de Assento - comodato">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser Protetor de Assento - revenda 28125791 Suzano Professional Protetor de assento · revenda Dispensers">
+    <a class="product-image" href="/emepel-preview/produtos/28125791/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28125834.png" alt="Dispenser Protetor de Assento — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28125791/">Dispenser Protetor de Assento - revenda</a></h3><p>Protetor de assento · revenda</p><span class="product-code">Cód. 28125791</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28125791/" aria-label="Ver detalhes de Dispenser Protetor de Assento - revenda">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20Protetor%20de%20Assento%20-%20revenda%20(c%C3%B3d.%2028125791)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser Protetor de Assento - revenda">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser Puxe Central - Papel higiênico - comodato 28127086 mod Papel higiênico puxe central · comodato Dispensers">
+    <a class="product-image" href="/emepel-preview/produtos/28127086/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28127086.png" alt="Dispenser Puxe Central - Papel higiênico — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28127086/">Dispenser Puxe Central - Papel higiênico - comodato</a></h3><p>Papel higiênico puxe central · comodato</p><span class="product-code">Cód. 28127086</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28127086/" aria-label="Ver detalhes de Dispenser Puxe Central - Papel higiênico - comodato">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20Puxe%20Central%20-%20Papel%20higi%C3%AAnico%20-%20comodato%20(c%C3%B3d.%2028127086)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser Puxe Central - Papel higiênico - comodato">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser Puxe Central - Papel higiênico - revenda 28127102 Suzano Professional Papel higiênico puxe central · revenda Dispensers">
+    <a class="product-image" href="/emepel-preview/produtos/28127102/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28127086.png" alt="Dispenser Puxe Central - Papel higiênico — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28127102/">Dispenser Puxe Central - Papel higiênico - revenda</a></h3><p>Papel higiênico puxe central · revenda</p><span class="product-code">Cód. 28127102</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28127102/" aria-label="Ver detalhes de Dispenser Puxe Central - Papel higiênico - revenda">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20Puxe%20Central%20-%20Papel%20higi%C3%AAnico%20-%20revenda%20(c%C3%B3d.%2028127102)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser Puxe Central - Papel higiênico - revenda">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser Puxe Central - Toalha - comodato 28125828 mod Toalha de mão puxe central · comodato Dispensers">
+    <a class="product-image" href="/emepel-preview/produtos/28125828/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28125828.png" alt="Dispenser Puxe Central - Toalha — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28125828/">Dispenser Puxe Central - Toalha - comodato</a></h3><p>Toalha de mão puxe central · comodato</p><span class="product-code">Cód. 28125828</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28125828/" aria-label="Ver detalhes de Dispenser Puxe Central - Toalha - comodato">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20Puxe%20Central%20-%20Toalha%20-%20comodato%20(c%C3%B3d.%2028125828)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser Puxe Central - Toalha - comodato">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser Puxe Central - Toalha - revenda 28125785 Suzano Professional Toalha de mão puxe central · revenda Dispensers">
+    <a class="product-image" href="/emepel-preview/produtos/28125785/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28125828.png" alt="Dispenser Puxe Central - Toalha — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28125785/">Dispenser Puxe Central - Toalha - revenda</a></h3><p>Toalha de mão puxe central · revenda</p><span class="product-code">Cód. 28125785</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28125785/" aria-label="Ver detalhes de Dispenser Puxe Central - Toalha - revenda">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20Puxe%20Central%20-%20Toalha%20-%20revenda%20(c%C3%B3d.%2028125785)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser Puxe Central - Toalha - revenda">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser Saquinho de Descarte de Absorvente - comodato 28125833 mod Saquinho de absorvente · comodato Dispensers">
+    <a class="product-image" href="/emepel-preview/produtos/28125833/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28125833.png" alt="Dispenser Saquinho de Descarte de Absorvente — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28125833/">Dispenser Saquinho de Descarte de Absorvente - comodato</a></h3><p>Saquinho de absorvente · comodato</p><span class="product-code">Cód. 28125833</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28125833/" aria-label="Ver detalhes de Dispenser Saquinho de Descarte de Absorvente - comodato">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20Saquinho%20de%20Descarte%20de%20Absorvente%20-%20comodato%20(c%C3%B3d.%2028125833)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser Saquinho de Descarte de Absorvente - comodato">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser Saquinho de Descarte de Absorvente - revenda 28125790 Suzano Professional Saquinho de absorvente · revenda Dispensers">
+    <a class="product-image" href="/emepel-preview/produtos/28125790/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28125833.png" alt="Dispenser Saquinho de Descarte de Absorvente — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28125790/">Dispenser Saquinho de Descarte de Absorvente - revenda</a></h3><p>Saquinho de absorvente · revenda</p><span class="product-code">Cód. 28125790</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28125790/" aria-label="Ver detalhes de Dispenser Saquinho de Descarte de Absorvente - revenda">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20Saquinho%20de%20Descarte%20de%20Absorvente%20-%20revenda%20(c%C3%B3d.%2028125790)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser Saquinho de Descarte de Absorvente - revenda">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser Smart Autocorte - comodato 28127088 mod Toalha de mão em rolo · comodato Dispensers">
+    <a class="product-image is-small" href="/emepel-preview/produtos/28127088/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28127088.png" alt="Dispenser Smart Autocorte — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28127088/">Dispenser Smart Autocorte - comodato</a></h3><p>Toalha de mão em rolo · comodato</p><span class="product-code">Cód. 28127088</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28127088/" aria-label="Ver detalhes de Dispenser Smart Autocorte - comodato">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20Smart%20Autocorte%20-%20comodato%20(c%C3%B3d.%2028127088)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser Smart Autocorte - comodato">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser Smart Autocorte - revenda 28127104 Suzano Professional Toalha de mão em rolo · revenda Dispensers">
+    <a class="product-image is-small" href="/emepel-preview/produtos/28127104/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28127088.png" alt="Dispenser Smart Autocorte — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28127104/">Dispenser Smart Autocorte - revenda</a></h3><p>Toalha de mão em rolo · revenda</p><span class="product-code">Cód. 28127104</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28127104/" aria-label="Ver detalhes de Dispenser Smart Autocorte - revenda">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20Smart%20Autocorte%20-%20revenda%20(c%C3%B3d.%2028127104)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser Smart Autocorte - revenda">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser Smart Interfoliado - comodato 28127100 mod Toalha de mão interfoliada · comodato Dispensers">
+    <a class="product-image" href="/emepel-preview/produtos/28127100/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28127100.png" alt="Dispenser Smart Interfoliado — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28127100/">Dispenser Smart Interfoliado - comodato</a></h3><p>Toalha de mão interfoliada · comodato</p><span class="product-code">Cód. 28127100</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28127100/" aria-label="Ver detalhes de Dispenser Smart Interfoliado - comodato">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20Smart%20Interfoliado%20-%20comodato%20(c%C3%B3d.%2028127100)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser Smart Interfoliado - comodato">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser Smart Interfoliado - revenda 28127106 Suzano Professional Toalha de mão interfoliada · revenda Dispensers">
+    <a class="product-image" href="/emepel-preview/produtos/28127106/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28127100.png" alt="Dispenser Smart Interfoliado — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28127106/">Dispenser Smart Interfoliado - revenda</a></h3><p>Toalha de mão interfoliada · revenda</p><span class="product-code">Cód. 28127106</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28127106/" aria-label="Ver detalhes de Dispenser Smart Interfoliado - revenda">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20Smart%20Interfoliado%20-%20revenda%20(c%C3%B3d.%2028127106)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser Smart Interfoliado - revenda">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser Smart Rolo - comodato 28127089 mod Papel higiênico em rolo · comodato Dispensers">
+    <a class="product-image is-small" href="/emepel-preview/produtos/28127089/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28127089.png" alt="Dispenser Smart Rolo — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28127089/">Dispenser Smart Rolo - comodato</a></h3><p>Papel higiênico em rolo · comodato</p><span class="product-code">Cód. 28127089</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28127089/" aria-label="Ver detalhes de Dispenser Smart Rolo - comodato">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20Smart%20Rolo%20-%20comodato%20(c%C3%B3d.%2028127089)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser Smart Rolo - comodato">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser Smart Rolo - revenda 28127105 Suzano Professional Papel higiênico em rolo · revenda Dispensers">
+    <a class="product-image is-small" href="/emepel-preview/produtos/28127105/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28127089.png" alt="Dispenser Smart Rolo — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28127105/">Dispenser Smart Rolo - revenda</a></h3><p>Papel higiênico em rolo · revenda</p><span class="product-code">Cód. 28127105</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28127105/" aria-label="Ver detalhes de Dispenser Smart Rolo - revenda">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20Smart%20Rolo%20-%20revenda%20(c%C3%B3d.%2028127105)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser Smart Rolo - revenda">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser Smooth Cut (Eco) - comodato 28125836 mod Toalha de mão em rolo · comodato Dispensers">
+    <a class="product-image" href="/emepel-preview/produtos/28125836/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28125836.png" alt="Dispenser Smooth Cut (Eco) — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28125836/">Dispenser Smooth Cut (Eco) - comodato</a></h3><p>Toalha de mão em rolo · comodato</p><span class="product-code">Cód. 28125836</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28125836/" aria-label="Ver detalhes de Dispenser Smooth Cut (Eco) - comodato">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20Smooth%20Cut%20(Eco)%20-%20comodato%20(c%C3%B3d.%2028125836)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser Smooth Cut (Eco) - comodato">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser Smooth Cut (Eco) - revenda 28125793 Suzano Professional Toalha de mão em rolo · revenda Dispensers">
+    <a class="product-image" href="/emepel-preview/produtos/28125793/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28125836.png" alt="Dispenser Smooth Cut (Eco) — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28125793/">Dispenser Smooth Cut (Eco) - revenda</a></h3><p>Toalha de mão em rolo · revenda</p><span class="product-code">Cód. 28125793</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28125793/" aria-label="Ver detalhes de Dispenser Smooth Cut (Eco) - revenda">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20Smooth%20Cut%20(Eco)%20-%20revenda%20(c%C3%B3d.%2028125793)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser Smooth Cut (Eco) - revenda">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser Windows Rolo Duplo - comodato 28125832 mod Papel higiênico em rolo · comodato Dispensers">
+    <a class="product-image" href="/emepel-preview/produtos/28125832/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28125832.png" alt="Dispenser Windows Rolo Duplo — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28125832/">Dispenser Windows Rolo Duplo - comodato</a></h3><p>Papel higiênico em rolo · comodato</p><span class="product-code">Cód. 28125832</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28125832/" aria-label="Ver detalhes de Dispenser Windows Rolo Duplo - comodato">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20Windows%20Rolo%20Duplo%20-%20comodato%20(c%C3%B3d.%2028125832)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser Windows Rolo Duplo - comodato">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser Windows Rolo Duplo - revenda 28125789 Suzano Professional Papel higiênico em rolo · revenda Dispensers">
+    <a class="product-image" href="/emepel-preview/produtos/28125789/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28125832.png" alt="Dispenser Windows Rolo Duplo — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28125789/">Dispenser Windows Rolo Duplo - revenda</a></h3><p>Papel higiênico em rolo · revenda</p><span class="product-code">Cód. 28125789</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28125789/" aria-label="Ver detalhes de Dispenser Windows Rolo Duplo - revenda">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20Windows%20Rolo%20Duplo%20-%20revenda%20(c%C3%B3d.%2028125789)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser Windows Rolo Duplo - revenda">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser Wiper Parede Aberto - comodato 28125838 mod Dispenser aberto para rolo · comodato Dispensers">
+    <a class="product-image" href="/emepel-preview/produtos/28125838/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28125838.png" alt="Dispenser Wiper Parede Aberto — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28125838/">Dispenser Wiper Parede Aberto - comodato</a></h3><p>Dispenser aberto para rolo · comodato</p><span class="product-code">Cód. 28125838</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28125838/" aria-label="Ver detalhes de Dispenser Wiper Parede Aberto - comodato">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20Wiper%20Parede%20Aberto%20-%20comodato%20(c%C3%B3d.%2028125838)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser Wiper Parede Aberto - comodato">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser Wiper Parede Aberto - revenda 28125795 Suzano Professional Dispenser aberto para rolo · revenda Dispensers">
+    <a class="product-image" href="/emepel-preview/produtos/28125795/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28125838.png" alt="Dispenser Wiper Parede Aberto — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28125795/">Dispenser Wiper Parede Aberto - revenda</a></h3><p>Dispenser aberto para rolo · revenda</p><span class="product-code">Cód. 28125795</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28125795/" aria-label="Ver detalhes de Dispenser Wiper Parede Aberto - revenda">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20Wiper%20Parede%20Aberto%20-%20revenda%20(c%C3%B3d.%2028125795)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser Wiper Parede Aberto - revenda">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser Wiper Rolo 200m - comodato 28127085 mod Dispenser fechado para rolo · comodato Dispensers">
+    <a class="product-image is-small" href="/emepel-preview/produtos/28127085/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28127085.png" alt="Dispenser Wiper Rolo 200m — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28127085/">Dispenser Wiper Rolo 200m - comodato</a></h3><p>Dispenser fechado para rolo · comodato</p><span class="product-code">Cód. 28127085</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28127085/" aria-label="Ver detalhes de Dispenser Wiper Rolo 200m - comodato">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20Wiper%20Rolo%20200m%20-%20comodato%20(c%C3%B3d.%2028127085)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser Wiper Rolo 200m - comodato">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="dispensers" data-product-search="Dispenser Wiper Rolo 200m - revenda 28127101 Suzano Professional Dispenser fechado para rolo · revenda Dispensers">
+    <a class="product-image is-small" href="/emepel-preview/produtos/28127101/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/28127085.png" alt="Dispenser Wiper Rolo 200m — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Dispensers</span>
+    <h3><a href="/emepel-preview/produtos/28127101/">Dispenser Wiper Rolo 200m - revenda</a></h3><p>Dispenser fechado para rolo · revenda</p><span class="product-code">Cód. 28127101</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/28127101/" aria-label="Ver detalhes de Dispenser Wiper Rolo 200m - revenda">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Dispenser%20Wiper%20Rolo%20200m%20-%20revenda%20(c%C3%B3d.%2028127101)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Dispenser Wiper Rolo 200m - revenda">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="acessorios" data-product-search="Guardanapo Grand Hotel Coquetel 30240818 Grand Hotel Lenços e guardanapos Acessórios e complementos">
+    <a class="product-image" href="/emepel-preview/produtos/30240818/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30240818.png" alt="Guardanapo Grand Hotel Coquetel — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Acessórios e complementos</span>
+    <h3><a href="/emepel-preview/produtos/30240818/">Guardanapo Grand Hotel Coquetel</a></h3><p>Lenços e guardanapos</p><span class="product-code">Cód. 30240818</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30240818/" aria-label="Ver detalhes de Guardanapo Grand Hotel Coquetel">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Guardanapo%20Grand%20Hotel%20Coquetel%20(c%C3%B3d.%2030240818)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Guardanapo Grand Hotel Coquetel">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="acessorios" data-product-search="Guardanapo Grand Hotel Família 30240832 Grand Hotel Lenços e guardanapos Acessórios e complementos">
+    <a class="product-image" href="/emepel-preview/produtos/30240832/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30240832.png" alt="Guardanapo Grand Hotel Família — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Acessórios e complementos</span>
+    <h3><a href="/emepel-preview/produtos/30240832/">Guardanapo Grand Hotel Família</a></h3><p>Lenços e guardanapos</p><span class="product-code">Cód. 30240832</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30240832/" aria-label="Ver detalhes de Guardanapo Grand Hotel Família">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Guardanapo%20Grand%20Hotel%20Fam%C3%ADlia%20(c%C3%B3d.%2030240832)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Guardanapo Grand Hotel Família">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="acessorios" data-product-search="Guardanapo Scott Balcão 30228963 Scott Lenços e guardanapos Acessórios e complementos">
+    <a class="product-image" href="/emepel-preview/produtos/30228963/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30228963.png" alt="Guardanapo Scott Balcão — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Acessórios e complementos</span>
+    <h3><a href="/emepel-preview/produtos/30228963/">Guardanapo Scott Balcão</a></h3><p>Lenços e guardanapos</p><span class="product-code">Cód. 30228963</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30228963/" aria-label="Ver detalhes de Guardanapo Scott Balcão">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Guardanapo%20Scott%20Balc%C3%A3o%20(c%C3%B3d.%2030228963)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Guardanapo Scott Balcão">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="acessorios" data-product-search="Higienizador de Assento 30197122 Suzano Professional Itens complementares Acessórios e complementos">
+    <a class="product-image is-small" href="/emepel-preview/produtos/30197122/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30197122.png" alt="Higienizador de Assento — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Acessórios e complementos</span>
+    <h3><a href="/emepel-preview/produtos/30197122/">Higienizador de Assento</a></h3><p>Itens complementares</p><span class="product-code">Cód. 30197122</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30197122/" aria-label="Ver detalhes de Higienizador de Assento">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Higienizador%20de%20Assento%20(c%C3%B3d.%2030197122)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Higienizador de Assento">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="toalhas" data-product-search="Kleenex 130M 30240058 Kleenex Toalha de mão em rolo Toalhas">
+    <a class="product-image is-small" href="/emepel-preview/produtos/30240058/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30240058.png" alt="Kleenex 130M — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Toalhas</span>
+    <h3><a href="/emepel-preview/produtos/30240058/">Kleenex 130M</a></h3><p>Toalha de mão em rolo</p><span class="product-code">Cód. 30240058</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30240058/" aria-label="Ver detalhes de Kleenex 130M">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Kleenex%20130M%20(c%C3%B3d.%2030240058)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Kleenex 130M">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="sabonetes" data-product-search="Kleenex Dermo Auto 4x1L 30228071 Kleenex Sabonete em espuma Sabonetes e cuidados">
+    <a class="product-image is-small" href="/emepel-preview/produtos/30228071/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30228071.png" alt="Kleenex Dermo Auto 4x1L — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Sabonetes e cuidados</span>
+    <h3><a href="/emepel-preview/produtos/30228071/">Kleenex Dermo Auto 4x1L</a></h3><p>Sabonete em espuma</p><span class="product-code">Cód. 30228071</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30228071/" aria-label="Ver detalhes de Kleenex Dermo Auto 4x1L">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Kleenex%20Dermo%20Auto%204x1L%20(c%C3%B3d.%2030228071)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Kleenex Dermo Auto 4x1L">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="acessorios" data-product-search="Lenço Kleenex 30210889 Kleenex Lenços e guardanapos Acessórios e complementos">
+    <a class="product-image" href="/emepel-preview/produtos/30210889/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30210889.png" alt="Lenço Kleenex — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Acessórios e complementos</span>
+    <h3><a href="/emepel-preview/produtos/30210889/">Lenço Kleenex</a></h3><p>Lenços e guardanapos</p><span class="product-code">Cód. 30210889</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30210889/" aria-label="Ver detalhes de Lenço Kleenex">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Len%C3%A7o%20Kleenex%20(c%C3%B3d.%2030210889)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Lenço Kleenex">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="toalhas" data-product-search="Max Pure 200M 30243464 Max Pure Toalha de mão em rolo Toalhas">
+    <a class="product-image" href="/emepel-preview/produtos/30243464/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30243464.png" alt="Max Pure 200M — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Toalhas</span>
+    <h3><a href="/emepel-preview/produtos/30243464/">Max Pure 200M</a></h3><p>Toalha de mão em rolo</p><span class="product-code">Cód. 30243464</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30243464/" aria-label="Ver detalhes de Max Pure 200M">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Max%20Pure%20200M%20(c%C3%B3d.%2030243464)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Max Pure 200M">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="toalhas" data-product-search="Max Pure 250fls 30249006 Max Pure Toalha interfoliada Toalhas">
+    <a class="product-image" href="/emepel-preview/produtos/30249006/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30249006.png" alt="Max Pure 250fls — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Toalhas</span>
+    <h3><a href="/emepel-preview/produtos/30249006/">Max Pure 250fls</a></h3><p>Toalha interfoliada</p><span class="product-code">Cód. 30249006</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30249006/" aria-label="Ver detalhes de Max Pure 250fls">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Max%20Pure%20250fls%20(c%C3%B3d.%2030249006)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Max Pure 250fls">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="papeis" data-product-search="Max Pure 500M 30247945 Max Pure Papel higiênico em rolo Papéis higiênicos">
+    <a class="product-image" href="/emepel-preview/produtos/30247945/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30247945.png" alt="Max Pure 500M — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Papéis higiênicos</span>
+    <h3><a href="/emepel-preview/produtos/30247945/">Max Pure 500M</a></h3><p>Papel higiênico em rolo</p><span class="product-code">Cód. 30247945</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30247945/" aria-label="Ver detalhes de Max Pure 500M">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Max%20Pure%20500M%20(c%C3%B3d.%2030247945)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Max Pure 500M">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="papeis" data-product-search="Neve Interfoliado 250fls 30226267 Neve Papel higiênico interfoliado Papéis higiênicos">
+    <a class="product-image is-small" href="/emepel-preview/produtos/30226267/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30226267.png" alt="Neve Interfoliado 250fls — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Papéis higiênicos</span>
+    <h3><a href="/emepel-preview/produtos/30226267/">Neve Interfoliado 250fls</a></h3><p>Papel higiênico interfoliado</p><span class="product-code">Cód. 30226267</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30226267/" aria-label="Ver detalhes de Neve Interfoliado 250fls">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Neve%20Interfoliado%20250fls%20(c%C3%B3d.%2030226267)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Neve Interfoliado 250fls">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="papeis" data-product-search="Neve Rolinho 12R 30240750 Neve Papel higiênico em rolo Papéis higiênicos">
+    <a class="product-image is-small" href="/emepel-preview/produtos/30240750/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30240750.png" alt="Neve Rolinho 12R — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Papéis higiênicos</span>
+    <h3><a href="/emepel-preview/produtos/30240750/">Neve Rolinho 12R</a></h3><p>Papel higiênico em rolo</p><span class="product-code">Cód. 30240750</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30240750/" aria-label="Ver detalhes de Neve Rolinho 12R">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Neve%20Rolinho%2012R%20(c%C3%B3d.%2030240750)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Neve Rolinho 12R">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="papeis" data-product-search="Neve Rolinho 4R 30225495 Neve Papel higiênico em rolo Papéis higiênicos">
+    <a class="product-image is-small" href="/emepel-preview/produtos/30225495/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30225495.png" alt="Neve Rolinho 4R — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Papéis higiênicos</span>
+    <h3><a href="/emepel-preview/produtos/30225495/">Neve Rolinho 4R</a></h3><p>Papel higiênico em rolo</p><span class="product-code">Cód. 30225495</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30225495/" aria-label="Ver detalhes de Neve Rolinho 4R">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Neve%20Rolinho%204R%20(c%C3%B3d.%2030225495)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Neve Rolinho 4R">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="acessorios" data-product-search="Placa para Mictório 30180216 Suzano Professional Itens complementares Acessórios e complementos">
+    <a class="product-image is-small" href="/emepel-preview/produtos/30180216/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30180216.png" alt="Placa para Mictório — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Acessórios e complementos</span>
+    <h3><a href="/emepel-preview/produtos/30180216/">Placa para Mictório</a></h3><p>Itens complementares</p><span class="product-code">Cód. 30180216</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30180216/" aria-label="Ver detalhes de Placa para Mictório">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Placa%20para%20Mict%C3%B3rio%20(c%C3%B3d.%2030180216)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Placa para Mictório">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="acessorios" data-product-search="Protetor de Assento 30203545 Suzano Professional Itens complementares Acessórios e complementos">
+    <a class="product-image" href="/emepel-preview/produtos/30203545/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30203545.png" alt="Protetor de Assento — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Acessórios e complementos</span>
+    <h3><a href="/emepel-preview/produtos/30203545/">Protetor de Assento</a></h3><p>Itens complementares</p><span class="product-code">Cód. 30203545</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30203545/" aria-label="Ver detalhes de Protetor de Assento">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Protetor%20de%20Assento%20(c%C3%B3d.%2030203545)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Protetor de Assento">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="acessorios" data-product-search="Saquinho de Absorvente 30220331 Suzano Professional Itens complementares Acessórios e complementos">
+    <a class="product-image" href="/emepel-preview/produtos/30220331/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30220331.png" alt="Saquinho de Absorvente — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Acessórios e complementos</span>
+    <h3><a href="/emepel-preview/produtos/30220331/">Saquinho de Absorvente</a></h3><p>Itens complementares</p><span class="product-code">Cód. 30220331</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30220331/" aria-label="Ver detalhes de Saquinho de Absorvente">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Saquinho%20de%20Absorvente%20(c%C3%B3d.%2030220331)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Saquinho de Absorvente">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="toalhas" data-product-search="Scott 170M 30207165 Scott Toalha de mão em rolo Toalhas">
+    <a class="product-image is-small" href="/emepel-preview/produtos/30207165/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30207165.png" alt="Scott 170M — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Toalhas</span>
+    <h3><a href="/emepel-preview/produtos/30207165/">Scott 170M</a></h3><p>Toalha de mão em rolo</p><span class="product-code">Cód. 30207165</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30207165/" aria-label="Ver detalhes de Scott 170M">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Scott%20170M%20(c%C3%B3d.%2030207165)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Scott 170M">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="toalhas" data-product-search="Scott 250fls 30179006 Scott Toalha interfoliada Toalhas">
+    <a class="product-image" href="/emepel-preview/produtos/30179006/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30179006.png" alt="Scott 250fls — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Toalhas</span>
+    <h3><a href="/emepel-preview/produtos/30179006/">Scott 250fls</a></h3><p>Toalha interfoliada</p><span class="product-code">Cód. 30179006</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30179006/" aria-label="Ver detalhes de Scott 250fls">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Scott%20250fls%20(c%C3%B3d.%2030179006)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Scott 250fls">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="toalhas" data-product-search="Scott 270M 30223490 Scott Toalha de mão em rolo Toalhas">
+    <a class="product-image is-small" href="/emepel-preview/produtos/30223490/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30223490.png" alt="Scott 270M — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Toalhas</span>
+    <h3><a href="/emepel-preview/produtos/30223490/">Scott 270M</a></h3><p>Toalha de mão em rolo</p><span class="product-code">Cód. 30223490</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30223490/" aria-label="Ver detalhes de Scott 270M">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Scott%20270M%20(c%C3%B3d.%2030223490)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Scott 270M">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="papeis" data-product-search="Scott 300M 30180115 Scott Papel higiênico em rolo Papéis higiênicos">
+    <a class="product-image is-small" href="/emepel-preview/produtos/30180115/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30180115.png" alt="Scott 300M — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Papéis higiênicos</span>
+    <h3><a href="/emepel-preview/produtos/30180115/">Scott 300M</a></h3><p>Papel higiênico em rolo</p><span class="product-code">Cód. 30180115</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30180115/" aria-label="Ver detalhes de Scott 300M">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Scott%20300M%20(c%C3%B3d.%2030180115)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Scott 300M">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="papeis" data-product-search="Scott 500M 30227945 Scott Papel higiênico em rolo Papéis higiênicos">
+    <a class="product-image is-small" href="/emepel-preview/produtos/30227945/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30227945.png" alt="Scott 500M — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Papéis higiênicos</span>
+    <h3><a href="/emepel-preview/produtos/30227945/">Scott 500M</a></h3><p>Papel higiênico em rolo</p><span class="product-code">Cód. 30227945</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30227945/" aria-label="Ver detalhes de Scott 500M">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Scott%20500M%20(c%C3%B3d.%2030227945)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Scott 500M">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="antissepticos" data-product-search="Scott Antisséptico Spray 4x800ml 30214174 Scott Antisséptico em spray Antissépticos">
+    <a class="product-image is-small" href="/emepel-preview/produtos/30214174/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30214174.png" alt="Scott Antisséptico Spray 4x800ml — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Antissépticos</span>
+    <h3><a href="/emepel-preview/produtos/30214174/">Scott Antisséptico Spray 4x800ml</a></h3><p>Antisséptico em spray</p><span class="product-code">Cód. 30214174</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30214174/" aria-label="Ver detalhes de Scott Antisséptico Spray 4x800ml">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Scott%20Antiss%C3%A9ptico%20Spray%204x800ml%20(c%C3%B3d.%2030214174)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Scott Antisséptico Spray 4x800ml">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="antissepticos" data-product-search="Scott Antisséptico Spray 6x300ml 30197119 Scott Antisséptico em spray Antissépticos">
+    <a class="product-image is-small" href="/emepel-preview/produtos/30197119/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30197119.png" alt="Scott Antisséptico Spray 6x300ml — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Antissépticos</span>
+    <h3><a href="/emepel-preview/produtos/30197119/">Scott Antisséptico Spray 6x300ml</a></h3><p>Antisséptico em spray</p><span class="product-code">Cód. 30197119</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30197119/" aria-label="Ver detalhes de Scott Antisséptico Spray 6x300ml">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Scott%20Antiss%C3%A9ptico%20Spray%206x300ml%20(c%C3%B3d.%2030197119)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Scott Antisséptico Spray 6x300ml">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="toalhas" data-product-search="Scott Basic 200M 30223464 Scott Toalha de mão em rolo Toalhas">
+    <a class="product-image is-small" href="/emepel-preview/produtos/30223464/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30223464.png" alt="Scott Basic 200M — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Toalhas</span>
+    <h3><a href="/emepel-preview/produtos/30223464/">Scott Basic 200M</a></h3><p>Toalha de mão em rolo</p><span class="product-code">Cód. 30223464</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30223464/" aria-label="Ver detalhes de Scott Basic 200M">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Scott%20Basic%20200M%20(c%C3%B3d.%2030223464)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Scott Basic 200M">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="toalhas" data-product-search="Scott Basic 250fls 30226303 Scott Toalha interfoliada Toalhas">
+    <a class="product-image" href="/emepel-preview/produtos/30226303/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30226303.png" alt="Scott Basic 250fls — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Toalhas</span>
+    <h3><a href="/emepel-preview/produtos/30226303/">Scott Basic 250fls</a></h3><p>Toalha interfoliada</p><span class="product-code">Cód. 30226303</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30226303/" aria-label="Ver detalhes de Scott Basic 250fls">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Scott%20Basic%20250fls%20(c%C3%B3d.%2030226303)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Scott Basic 250fls">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="toalhas" data-product-search="Scott Basic 350M (184 mm) 30228198 Scott Toalha de mão em rolo Toalhas">
+    <a class="product-image" href="/emepel-preview/produtos/30228198/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30228198.png" alt="Scott Basic 350M (184 mm) — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Toalhas</span>
+    <h3><a href="/emepel-preview/produtos/30228198/">Scott Basic 350M (184 mm)</a></h3><p>Toalha de mão em rolo</p><span class="product-code">Cód. 30228198</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30228198/" aria-label="Ver detalhes de Scott Basic 350M (184 mm)">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Scott%20Basic%20350M%20(184%20mm)%20(c%C3%B3d.%2030228198)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Scott Basic 350M (184 mm)">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="toalhas" data-product-search="Scott Basic 350M (200 mm) 30223456 Scott Toalha de mão em rolo Toalhas">
+    <a class="product-image" href="/emepel-preview/produtos/30223456/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30223456.png" alt="Scott Basic 350M (200 mm) — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Toalhas</span>
+    <h3><a href="/emepel-preview/produtos/30223456/">Scott Basic 350M (200 mm)</a></h3><p>Toalha de mão em rolo</p><span class="product-code">Cód. 30223456</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30223456/" aria-label="Ver detalhes de Scott Basic 350M (200 mm)">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Scott%20Basic%20350M%20(200%20mm)%20(c%C3%B3d.%2030223456)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Scott Basic 350M (200 mm)">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="toalhas" data-product-search="Scott Essential 160M 30227970 Scott Toalha de mão em rolo Toalhas">
+    <a class="product-image is-small" href="/emepel-preview/produtos/30227970/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30227970.png" alt="Scott Essential 160M — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Toalhas</span>
+    <h3><a href="/emepel-preview/produtos/30227970/">Scott Essential 160M</a></h3><p>Toalha de mão em rolo</p><span class="product-code">Cód. 30227970</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30227970/" aria-label="Ver detalhes de Scott Essential 160M">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Scott%20Essential%20160M%20(c%C3%B3d.%2030227970)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Scott Essential 160M">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="sabonetes" data-product-search="Scott Pure 6x800ml 30223447 Scott Sabonete Scott Pure · refil de 800 ml Sabonetes e cuidados">
+    <a class="product-image is-small" href="/emepel-preview/produtos/30223447/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30223447.png" alt="Scott Pure 6x800ml — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Sabonetes e cuidados</span>
+    <h3><a href="/emepel-preview/produtos/30223447/">Scott Pure 6x800ml</a></h3><p>Sabonete Scott Pure · refil de 800 ml</p><span class="product-code">Cód. 30223447</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30223447/" aria-label="Ver detalhes de Scott Pure 6x800ml">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Scott%20Pure%206x800ml%20(c%C3%B3d.%2030223447)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Scott Pure 6x800ml">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="sabonetes" data-product-search="Scott Pure Espuma 4x1L 30223454 Scott Sabonete em espuma Sabonetes e cuidados">
+    <a class="product-image is-small" href="/emepel-preview/produtos/30223454/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30223454.png" alt="Scott Pure Espuma 4x1L — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Sabonetes e cuidados</span>
+    <h3><a href="/emepel-preview/produtos/30223454/">Scott Pure Espuma 4x1L</a></h3><p>Sabonete em espuma</p><span class="product-code">Cód. 30223454</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30223454/" aria-label="Ver detalhes de Scott Pure Espuma 4x1L">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Scott%20Pure%20Espuma%204x1L%20(c%C3%B3d.%2030223454)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Scott Pure Espuma 4x1L">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="sabonetes" data-product-search="Scott Pure Spray 6x400ml 30223371 Scott Sabonete em spray Sabonetes e cuidados">
+    <a class="product-image is-small" href="/emepel-preview/produtos/30223371/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30223371.png" alt="Scott Pure Spray 6x400ml — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Sabonetes e cuidados</span>
+    <h3><a href="/emepel-preview/produtos/30223371/">Scott Pure Spray 6x400ml</a></h3><p>Sabonete em spray</p><span class="product-code">Cód. 30223371</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30223371/" aria-label="Ver detalhes de Scott Pure Spray 6x400ml">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Scott%20Pure%20Spray%206x400ml%20(c%C3%B3d.%2030223371)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Scott Pure Spray 6x400ml">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="toalhas" data-product-search="Scott Puxe Central 200M 30243404 Scott Toalha de mão em rolo Toalhas">
+    <a class="product-image is-small" href="/emepel-preview/produtos/30243404/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30243404.png" alt="Scott Puxe Central 200M — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Toalhas</span>
+    <h3><a href="/emepel-preview/produtos/30243404/">Scott Puxe Central 200M</a></h3><p>Toalha de mão em rolo</p><span class="product-code">Cód. 30243404</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30243404/" aria-label="Ver detalhes de Scott Puxe Central 200M">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Scott%20Puxe%20Central%20200M%20(c%C3%B3d.%2030243404)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Scott Puxe Central 200M">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="papeis" data-product-search="Scott Puxe Central 250M 30243510 Scott Papel higiênico puxe central Papéis higiênicos">
+    <a class="product-image is-small" href="/emepel-preview/produtos/30243510/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30243510.png" alt="Scott Puxe Central 250M — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Papéis higiênicos</span>
+    <h3><a href="/emepel-preview/produtos/30243510/">Scott Puxe Central 250M</a></h3><p>Papel higiênico puxe central</p><span class="product-code">Cód. 30243510</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30243510/" aria-label="Ver detalhes de Scott Puxe Central 250M">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Scott%20Puxe%20Central%20250M%20(c%C3%B3d.%2030243510)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Scott Puxe Central 250M">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="sabonetes" data-product-search="Scott Spray 6x400ml 30228058 Scott Sabonete em spray Sabonetes e cuidados">
+    <a class="product-image is-small" href="/emepel-preview/produtos/30228058/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30228058.png" alt="Scott Spray 6x400ml — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Sabonetes e cuidados</span>
+    <h3><a href="/emepel-preview/produtos/30228058/">Scott Spray 6x400ml</a></h3><p>Sabonete em spray</p><span class="product-code">Cód. 30228058</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30228058/" aria-label="Ver detalhes de Scott Spray 6x400ml">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20Scott%20Spray%206x400ml%20(c%C3%B3d.%2030228058)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de Scott Spray 6x400ml">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="panos" data-product-search="WypAll X50 Jumbo 30243056 WypAll Pano de limpeza Panos de limpeza">
+    <a class="product-image" href="/emepel-preview/produtos/30243056/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30243056.png" alt="WypAll X50 Jumbo — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Panos de limpeza</span>
+    <h3><a href="/emepel-preview/produtos/30243056/">WypAll X50 Jumbo</a></h3><p>Pano de limpeza</p><span class="product-code">Cód. 30243056</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30243056/" aria-label="Ver detalhes de WypAll X50 Jumbo">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20WypAll%20X50%20Jumbo%20(c%C3%B3d.%2030243056)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de WypAll X50 Jumbo">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="panos" data-product-search="WypAll X50 Simplimax 30243109 WypAll Pano de limpeza Panos de limpeza">
+    <a class="product-image" href="/emepel-preview/produtos/30243109/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30243109.png" alt="WypAll X50 Simplimax — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Panos de limpeza</span>
+    <h3><a href="/emepel-preview/produtos/30243109/">WypAll X50 Simplimax</a></h3><p>Pano de limpeza</p><span class="product-code">Cód. 30243109</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30243109/" aria-label="Ver detalhes de WypAll X50 Simplimax">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20WypAll%20X50%20Simplimax%20(c%C3%B3d.%2030243109)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de WypAll X50 Simplimax">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="panos" data-product-search="WypAll X60 Dobrados Liso 30243120 WypAll Pano de limpeza Panos de limpeza">
+    <a class="product-image" href="/emepel-preview/produtos/30243120/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30243120.png" alt="WypAll X60 Dobrados Liso — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Panos de limpeza</span>
+    <h3><a href="/emepel-preview/produtos/30243120/">WypAll X60 Dobrados Liso</a></h3><p>Pano de limpeza</p><span class="product-code">Cód. 30243120</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30243120/" aria-label="Ver detalhes de WypAll X60 Dobrados Liso">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20WypAll%20X60%20Dobrados%20Liso%20(c%C3%B3d.%2030243120)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de WypAll X60 Dobrados Liso">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="panos" data-product-search="WypAll X60 Higiene Corporal 30243130 WypAll Pano de limpeza Panos de limpeza">
+    <a class="product-image" href="/emepel-preview/produtos/30243130/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30243130.png" alt="WypAll X60 Higiene Corporal — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Panos de limpeza</span>
+    <h3><a href="/emepel-preview/produtos/30243130/">WypAll X60 Higiene Corporal</a></h3><p>Pano de limpeza</p><span class="product-code">Cód. 30243130</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30243130/" aria-label="Ver detalhes de WypAll X60 Higiene Corporal">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20WypAll%20X60%20Higiene%20Corporal%20(c%C3%B3d.%2030243130)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de WypAll X60 Higiene Corporal">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="panos" data-product-search="WypAll X60 Jumbo 30243061 WypAll Pano de limpeza Panos de limpeza">
+    <a class="product-image" href="/emepel-preview/produtos/30243061/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30243061.png" alt="WypAll X60 Jumbo — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Panos de limpeza</span>
+    <h3><a href="/emepel-preview/produtos/30243061/">WypAll X60 Jumbo</a></h3><p>Pano de limpeza</p><span class="product-code">Cód. 30243061</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30243061/" aria-label="Ver detalhes de WypAll X60 Jumbo">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20WypAll%20X60%20Jumbo%20(c%C3%B3d.%2030243061)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de WypAll X60 Jumbo">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="panos" data-product-search="WypAll X70 Extragrande 30243097 WypAll Pano de limpeza Panos de limpeza">
+    <a class="product-image" href="/emepel-preview/produtos/30243097/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30243097.png" alt="WypAll X70 Extragrande — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Panos de limpeza</span>
+    <h3><a href="/emepel-preview/produtos/30243097/">WypAll X70 Extragrande</a></h3><p>Pano de limpeza</p><span class="product-code">Cód. 30243097</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30243097/" aria-label="Ver detalhes de WypAll X70 Extragrande">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20WypAll%20X70%20Extragrande%20(c%C3%B3d.%2030243097)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de WypAll X70 Extragrande">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="panos" data-product-search="WypAll X70 Jumbo 30243064 WypAll Pano de limpeza Panos de limpeza">
+    <a class="product-image" href="/emepel-preview/produtos/30243064/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30243064.png" alt="WypAll X70 Jumbo — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Panos de limpeza</span>
+    <h3><a href="/emepel-preview/produtos/30243064/">WypAll X70 Jumbo</a></h3><p>Pano de limpeza</p><span class="product-code">Cód. 30243064</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30243064/" aria-label="Ver detalhes de WypAll X70 Jumbo">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20WypAll%20X70%20Jumbo%20(c%C3%B3d.%2030243064)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de WypAll X70 Jumbo">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="panos" data-product-search="WypAll X70 Multiúso 30243205 WypAll Pano de limpeza Panos de limpeza">
+    <a class="product-image" href="/emepel-preview/produtos/30243205/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30243205.png" alt="WypAll X70 Multiúso — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Panos de limpeza</span>
+    <h3><a href="/emepel-preview/produtos/30243205/">WypAll X70 Multiúso</a></h3><p>Pano de limpeza</p><span class="product-code">Cód. 30243205</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30243205/" aria-label="Ver detalhes de WypAll X70 Multiúso">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20WypAll%20X70%20Multi%C3%BAso%20(c%C3%B3d.%2030243205)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de WypAll X70 Multiúso">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="panos" data-product-search="WypAll X70 Plus 30242846 WypAll Pano de limpeza Panos de limpeza">
+    <a class="product-image" href="/emepel-preview/produtos/30242846/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30242846.png" alt="WypAll X70 Plus — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Panos de limpeza</span>
+    <h3><a href="/emepel-preview/produtos/30242846/">WypAll X70 Plus</a></h3><p>Pano de limpeza</p><span class="product-code">Cód. 30242846</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30242846/" aria-label="Ver detalhes de WypAll X70 Plus">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20WypAll%20X70%20Plus%20(c%C3%B3d.%2030242846)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de WypAll X70 Plus">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="panos" data-product-search="WypAll X75 30242838 WypAll Pano de limpeza Panos de limpeza">
+    <a class="product-image" href="/emepel-preview/produtos/30242838/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30242838.png" alt="WypAll X75 — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Panos de limpeza</span>
+    <h3><a href="/emepel-preview/produtos/30242838/">WypAll X75</a></h3><p>Pano de limpeza</p><span class="product-code">Cód. 30242838</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30242838/" aria-label="Ver detalhes de WypAll X75">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20WypAll%20X75%20(c%C3%B3d.%2030242838)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de WypAll X75">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="panos" data-product-search="WypAll X75 Força Max 30243089 WypAll Pano de limpeza Panos de limpeza">
+    <a class="product-image" href="/emepel-preview/produtos/30243089/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30243089.png" alt="WypAll X75 Força Max — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Panos de limpeza</span>
+    <h3><a href="/emepel-preview/produtos/30243089/">WypAll X75 Força Max</a></h3><p>Pano de limpeza</p><span class="product-code">Cód. 30243089</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30243089/" aria-label="Ver detalhes de WypAll X75 Força Max">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20WypAll%20X75%20For%C3%A7a%20Max%20(c%C3%B3d.%2030243089)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de WypAll X75 Força Max">Solicitar orçamento</a></div></div></article>
+<article class="product-card" data-product-category="panos" data-product-search="WypAll X80 30242837 WypAll Pano de limpeza Panos de limpeza">
+    <a class="product-image" href="/emepel-preview/produtos/30242837/" tabindex="-1" aria-hidden="true"><img src="/emepel-preview/assets/images/products/30242837.png" alt="WypAll X80 — imagem oficial" loading="lazy" width="320" height="230"></a>
+    <div class="product-card-body"><span class="product-category">Panos de limpeza</span>
+    <h3><a href="/emepel-preview/produtos/30242837/">WypAll X80</a></h3><p>Pano de limpeza</p><span class="product-code">Cód. 30242837</span>
+    <div class="product-card-actions"><a class="product-link" href="/emepel-preview/produtos/30242837/" aria-label="Ver detalhes de WypAll X80">Ver detalhes <span aria-hidden="true">→</span></a>
+    <a class="product-quote" href="https://wa.me/5519981292364?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20WypAll%20X80%20(c%C3%B3d.%2030242837)." target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento de WypAll X80">Solicitar orçamento</a></div></div></article>
           </div>
+          <div class="catalog-empty" data-products-empty hidden>
+            <h3>Vamos encontrar outra opção?</h3>
+            <p>Tente outro nome ou código, ou fale com a EMEPEL para receber uma indicação.</p>
+            <a class="button button-secondary" href="https://wa.me/5519981292364" target="_blank" rel="noopener noreferrer">Falar com um consultor</a>
+          </div>
+          <nav class="catalog-pagination" aria-label="Páginas do catálogo" data-pagination hidden>
+            <button class="button button-secondary" type="button" data-page-previous>← Anterior</button>
+            <span data-page-status aria-live="polite"></span>
+            <button class="button button-secondary" type="button" data-page-next>Próxima →</button>
+          </nav>
         </div>
 
         <div class="showcase-contact">

@@ -4,10 +4,6 @@ const nav = document.querySelector('[data-nav]');
 const navLinks = [...document.querySelectorAll('.main-nav a')];
 const contactsToggle = document.querySelector('[data-contacts-toggle]');
 const contactsPanel = document.querySelector('[data-contacts-panel]');
-const productFilters = [...document.querySelectorAll('[data-filter]')];
-const productGrid = document.querySelector('[data-product-grid]');
-const productCards = [...document.querySelectorAll('[data-product-category]')];
-const filterStatus = document.querySelector('[data-filter-status]');
 const mobileMenu = window.matchMedia('(max-width: 1080px)');
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 const menuBackground = [...document.querySelectorAll('main, footer')];
@@ -60,34 +56,12 @@ header.addEventListener('keydown', (event) => {
 mobileMenu.addEventListener('change', () => setMenuOpen(false));
 setMenuOpen(false);
 
-contactsToggle.addEventListener('click', () => {
+contactsToggle?.addEventListener('click', () => {
   const willOpen = contactsToggle.getAttribute('aria-expanded') !== 'true';
   contactsToggle.setAttribute('aria-expanded', String(willOpen));
   contactsToggle.textContent = willOpen ? 'Ocultar contatos regionais' : 'Ver contatos regionais';
   contactsPanel.hidden = !willOpen;
   if (willOpen) contactsPanel.scrollIntoView({ behavior: reducedMotion.matches ? 'instant' : 'smooth', block: 'nearest' });
-});
-
-productFilters.forEach((button) => {
-  button.addEventListener('click', () => {
-    const selectedFilter = button.dataset.filter;
-
-    productFilters.forEach((filterButton) => {
-      const isSelected = filterButton === button;
-      filterButton.classList.toggle('is-active', isSelected);
-      filterButton.setAttribute('aria-pressed', String(isSelected));
-    });
-
-    let visibleProducts = 0;
-    productCards.forEach((card) => {
-      const shouldShow = selectedFilter === 'todos' || card.dataset.productCategory === selectedFilter;
-      card.hidden = !shouldShow;
-      if (shouldShow) visibleProducts += 1;
-    });
-
-    productGrid.classList.toggle('is-filtered', selectedFilter !== 'todos');
-    filterStatus.textContent = `${visibleProducts} ${visibleProducts === 1 ? 'produto exibido' : 'produtos exibidos'}.`;
-  });
 });
 
 const sections = [...document.querySelectorAll('main section[id]')];
@@ -96,6 +70,8 @@ const syncPageNavigation = () => {
   // Separate thresholds keep the compact header stable near the top of the page.
   const isCompact = header.classList.contains('is-scrolled');
   header.classList.toggle('is-scrolled', window.scrollY > (isCompact ? 24 : 80));
+
+  if (!sections.length) return;
 
   const readingLine = header.getBoundingClientRect().height + 140;
   const atPageEnd = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;

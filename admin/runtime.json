@@ -1,0 +1,9 @@
+{
+  "mode": "production",
+  "basePath": "/emepel-preview/",
+  "siteUrl": "https://jopila.github.io/emepel-preview/",
+  "repository": "Jopila/site-emepel",
+  "branch": "main",
+  "authUrl": "",
+  "authEndpoint": "auth"
+}
