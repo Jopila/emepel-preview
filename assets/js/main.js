@@ -22,6 +22,7 @@ const setMenuOpen = (open, restoreFocus = false) => {
 menuToggle.addEventListener('click', () => {
   const willOpen = menuToggle.getAttribute('aria-expanded') !== 'true';
   setMenuOpen(willOpen);
+  if (willOpen && mobileMenu.matches) navLinks[0]?.focus({ preventScroll: true });
 });
 
 document.querySelectorAll('a[href^="#"]').forEach((link) => {
@@ -55,6 +56,22 @@ header.addEventListener('keydown', (event) => {
 
 mobileMenu.addEventListener('change', () => setMenuOpen(false));
 setMenuOpen(false);
+
+// The product name is also the link's accessible name. Escape only hides the label.
+const spots = document.querySelectorAll('.product-spot');
+if (spots.length) {
+  document.addEventListener('keydown', (event) => {
+    if (event.key !== 'Escape') return;
+    spots.forEach((spot) => {
+      if (spot.matches(':hover, :focus-visible')) spot.classList.add('is-dismissed');
+    });
+  });
+  spots.forEach((spot) => {
+    const reset = () => spot.classList.remove('is-dismissed');
+    spot.addEventListener('pointerenter', reset);
+    spot.addEventListener('focus', reset);
+  });
+}
 
 contactsToggle?.addEventListener('click', () => {
   const willOpen = contactsToggle.getAttribute('aria-expanded') !== 'true';

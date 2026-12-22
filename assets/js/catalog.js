@@ -5,6 +5,7 @@ if (grid) {
   const cards = [...grid.querySelectorAll('[data-product-category]')];
   const products = cards.map((element) => ({ element, category: element.dataset.productCategory, search: element.dataset.productSearch }));
   const filters = [...document.querySelectorAll('[data-filter]')];
+  const select = document.querySelector('[data-category-select]');
   const search = document.querySelector('#product-search');
   const clear = document.querySelector('[data-search-clear]');
   const status = document.querySelector('[data-filter-status]');
@@ -21,6 +22,7 @@ if (grid) {
     page = result.page;
     const visible = new Set(result.items.map((product) => product.element));
     cards.forEach((card) => { card.hidden = !visible.has(card); });
+    select.value = category;
     filters.forEach((button) => {
       const selected = button.dataset.filter === category;
       button.classList.toggle('is-active', selected);
@@ -49,8 +51,14 @@ if (grid) {
     page = Number(params.get('pagina')) || 1;
     render(false);
   }
+  function selectCategory(value) {
+    category = value;
+    page = 1;
+    render();
+  }
   search.addEventListener('input', () => { page = 1; render(); });
-  filters.forEach((button) => button.addEventListener('click', () => { category = button.dataset.filter; page = 1; render(); }));
+  select.addEventListener('change', () => selectCategory(select.value));
+  filters.forEach((button) => button.addEventListener('click', () => selectCategory(button.dataset.filter)));
   clear.addEventListener('click', () => { search.value = ''; category = 'todos'; page = 1; render(); search.focus(); });
   for (const [button, increment] of [[previous, -1], [next, 1]]) button.addEventListener('click', () => {
     page += increment; render();
@@ -59,4 +67,5 @@ if (grid) {
   });
   window.addEventListener('popstate', fromUrl);
   fromUrl();
+  document.querySelectorAll('[data-filter-control]').forEach((control) => { control.hidden = false; });
 }
