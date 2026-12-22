@@ -1,7 +1,7 @@
 export const normalizeSearch = (value) => String(value ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase('pt-BR').trim();
 
 export function filterProducts(products, { category = 'todos', query = '' } = {}) {
-  const terms = normalizeSearch(query).split(/\s+/).filter(Boolean);
+  const terms = normalizeSearch(query).split(/[\s-]+/).filter(Boolean);
   return products.filter((product) => (category === 'todos' || product.category === category)
     && terms.every((term) => normalizeSearch(product.search ?? `${product.title} ${product.code} ${product.brand || ''} ${product.summary || ''}`).includes(term)));
 }

@@ -8,6 +8,10 @@ import { parseProductSummary, productSections } from './presentation.js';
  * Component-name selectors (not generated hashes) are checked in browser QA.
  */
 const component = (name) => `[class*="-${name}"]`;
+const categorySections = {
+  title: { title: 'Informações da categoria', hint: 'Organize os filtros da vitrine para facilitar a busca.' },
+  heading: { title: 'Guia de compra', hint: 'A página aparece no site quando a categoria está ativa e tem ao menos um produto publicado.' },
+};
 
 function element(tag, className, text) {
   const node = document.createElement(tag);
@@ -125,7 +129,7 @@ function decorateEditor(root, runtime) {
     const name = label?.htmlFor.match(/^(.+)-field-\d+$/)?.[1];
     if (!name) continue;
     field.dataset.emepelField = name;
-    const section = productEditor ? productSections[name] : name === 'title' ? { title: 'Informações da categoria', hint: 'Organize os filtros da vitrine para facilitar a busca.' } : null;
+    const section = productEditor ? productSections[name] : categorySections[name];
     if (section && !field.querySelector(':scope > .emepel-form-section')) {
       const heading = element('div', 'emepel-form-section');
       heading.append(element('h2', '', section.title), element('p', '', section.hint));

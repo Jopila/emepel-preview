@@ -47,7 +47,7 @@ export function createCMSConfig(runtime) {
       },
       {
         name: 'categories', label: 'Categorias', label_singular: 'Categoria', folder: 'content/categories',
-        description: 'Organize os filtros que ajudam o cliente a encontrar os produtos.',
+        description: 'Organize os filtros da vitrine e edite os guias de compra de cada categoria.',
         create: true, delete: false, format: 'json', extension: 'json', slug: '{{slug}}',
         summary: '{{title}}', sortable_fields: [{ field: 'order', label: 'Ordem no filtro', default_sort: 'asc' }, { field: 'title', label: 'Nome' }], editor: { preview: false },
         fields: [
@@ -55,6 +55,10 @@ export function createCMSConfig(runtime) {
           { name: 'slug', label: 'Identificador', widget: 'string', pattern: ['^[a-z0-9]+(?:-[a-z0-9]+)*$', 'Use letras minúsculas, números e hífens.'], hint: 'Exemplo: papeis-higienicos. Não altere se já houver produtos nesta categoria.' },
           { name: 'active', label: 'Categoria ativa no site', widget: 'boolean', default: true, hint: 'Desativar oculta também seus produtos da vitrine, sem apagar os cadastros.' },
           { name: 'order', label: 'Ordem no filtro', widget: 'number', value_type: 'int', min: 0, default: 100 },
+          { name: 'heading', label: 'Título da página da categoria', widget: 'string', required: false, hint: 'Use o nome que seus clientes procuram, como “Papel higiênico para empresas”.' },
+          { name: 'intro', label: 'Resumo da categoria', widget: 'text', required: false, hint: 'Apresente os produtos e suas diferenças em uma ou duas frases. Esse texto também pode aparecer nas buscas.' },
+          { name: 'question', label: 'Dúvida frequente de compra', widget: 'string', required: false },
+          { name: 'answer', label: 'Orientação para o cliente', widget: 'text', required: false, hint: 'A pergunta e a resposta aparecem juntas quando as duas estão preenchidas.' },
         ],
       },
     ],

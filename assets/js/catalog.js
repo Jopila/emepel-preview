@@ -1,4 +1,4 @@
-import { filterProducts, paginate } from './catalog-state.js';
+import { filterProducts, paginate } from './catalog-state.js?v=20261222';
 
 const grid = document.querySelector('[data-product-grid]');
 if (grid) {
