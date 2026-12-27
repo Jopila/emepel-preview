@@ -1,4 +1,4 @@
-import { filterProducts, paginate } from './catalog-state.js?v=20261222';
+import { filterProducts, paginate } from './catalog-state.js?v=20261227';
 
 const grid = document.querySelector('[data-product-grid]');
 if (grid) {
@@ -14,6 +14,8 @@ if (grid) {
   const previous = document.querySelector('[data-page-previous]');
   const next = document.querySelector('[data-page-next]');
   const pageStatus = document.querySelector('[data-page-status]');
+  const shortcuts = document.querySelector('[data-shortcuts]');
+  const jump = shortcuts.querySelector('[data-go-to-page]');
   let category = 'todos';
   let page = 1;
 
@@ -31,6 +33,13 @@ if (grid) {
     status.textContent = result.total === 0 ? 'Nenhum produto encontrado.' : `${result.total} ${result.total === 1 ? 'produto encontrado' : 'produtos encontrados'}${result.pageCount > 1 ? ` · mostrando ${result.items.length} nesta página` : ''}.`;
     empty.hidden = result.total !== 0;
     pager.hidden = result.pageCount <= 1;
+    shortcuts.hidden = result.total <= 3;
+    jump.closest('label').hidden = pager.hidden;
+    if (jump.options.length !== result.pageCount) {
+      jump.replaceChildren(...Array.from({ length: result.pageCount }, (_, i) =>
+        new Option(`Página ${i + 1} de ${result.pageCount}`, String(i + 1))));
+    }
+    jump.value = String(page);
     previous.disabled = page === 1;
     next.disabled = page === result.pageCount;
     pageStatus.textContent = `Página ${page} de ${result.pageCount}`;
@@ -60,10 +69,24 @@ if (grid) {
   select.addEventListener('change', () => selectCategory(select.value));
   filters.forEach((button) => button.addEventListener('click', () => selectCategory(button.dataset.filter)));
   clear.addEventListener('click', () => { search.value = ''; category = 'todos'; page = 1; render(); search.focus(); });
-  for (const [button, increment] of [[previous, -1], [next, 1]]) button.addEventListener('click', () => {
-    page += increment; render();
-    document.getElementById('produtos-title').focus({ preventScroll: true });
-    document.getElementById('produtos-title').scrollIntoView({ block: 'start' });
+  function goToPage(number) {
+    page = number;
+    render();
+    const first = grid.querySelector('.product-card:not([hidden])');
+    first?.querySelector('h3 a')?.focus({ preventScroll: true });
+    grid.parentElement.scrollIntoView({ block: 'start' });
+  }
+  previous.addEventListener('click', () => goToPage(page - 1));
+  next.addEventListener('click', () => goToPage(page + 1));
+  jump.addEventListener('change', () => goToPage(Number(jump.value)));
+  shortcuts.querySelector('[data-edit-search]').addEventListener('click', () => {
+    search.focus({ preventScroll: true });
+    search.closest('.catalog-search').scrollIntoView({ block: 'start' });
+  });
+  search.addEventListener('keydown', (event) => {
+    if (event.key !== 'Enter' || event.isComposing) return;
+    search.blur();
+    status.scrollIntoView({ block: 'start' });
   });
   window.addEventListener('popstate', fromUrl);
   fromUrl();
